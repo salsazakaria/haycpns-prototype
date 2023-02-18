@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Download Sertifikat! - Haycpns!</title>
+    
+</head>
+<body class="sm:bg-dashbgdark  bg-dashside scrollbar scrollbar-thumb-blue-50 scrollbar-track-white scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+    <!-- SIDEBAR & CONTENT -->
+    <div class="sm:flex sm:flex-row-reverse sm:flex-none">
+
+        <!-- COURSE CONTENT -->
+        <div class="xl:px-24 sm:relative sm:top-6 sm:mr-10 absolute z-50 px-6 w-full top-[110px]">
+
+            <!-- CERTIFICATE -->
+            <div class=" bg-dashside aspect-w-16 aspect-h-9 rounded-3xl ">
+                
+                <!-- CERTIFICATE -->
+                <div class=" rounded-3xl flex justify-center items-center">
+                    <img class=" h-[90%]  object-cover rounded-xl" src="../../assets/certificate/certificate.png" alt="">
+                </div>
+
+            </div>
+            
+
+            <!-- TITLE & NEXT BUTTON -->
+            <div class="sm:mt-3 sm:flex sm:justify-between sm:items-center">
+                <div class=" text-white my-2">
+                    <p class=" lg:mb-1 lg:text-2xl md:text-lg text-sm">Download Certificate</p>
+                    <p class=" lg:text-sm md:text-[11px] text-[9px] text-slate-700">Selamat! kamu telah menyelesaikan kelas & siap ikut seleksi</p>
+                </div>
+
+                <div class="hidden">
+                    <a class="lg:text-base md:text-[14px] transition-colors bg-mainalt hover:bg-main text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center" href=""> Next Lessons</a>
+                </div>
+
+                <div class="">
+                    <a class=" lg:text-base md:text-[14px] transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center" href=""> Download Certificate</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR MENU -->
+        <div class=" lg:w-[370px] md:w-[390px] sm:w-[390px] sm:overflow-auto sm:pr-6 sm:mx-4 sm:my-4 sm:px-4 sm:py-5 bg-dashside rounded-3xl relative mx-6 my-4 scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px] ">
+
+            <!-- HEADER -->
+            <div class=" ">
+                
+                <!-- USER PROFILE -->
+                <div class=" flex justify-between items-center">
+                    
+                    <!-- USER PROFILE -->
+                    <div class="flex">
+                        <!-- AVATAR -->
+                        <div class="xl:w-14 xl:h-14 md:w-12 sm:h-12 w-10 h-10 rounded-full">
+                            <img class="object-cover" src="../../assets/avatars/avatar-1.png" alt="">
+                        </div>
+
+                        <!-- USER INFO -->
+                        <div class="ml-2 flex flex-col">
+                            <!-- NAME -->
+                            <p class="xl:text-base md:text-sm text-[10px] text-white mb-1">Wira Wahyudi</p>
+
+                            <!-- STATUS -->
+                            <a class="xl:text-xs md:text-[10px] w-fit  bg-merahmuda text-white font-semibold text-[9px] py-[2px] px-2 rounded-md " href=""> Belum Siap </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PROGRESS BAR -->
+                <div class="mt-4">
+                    <!-- PROGRESS BAR-->
+                    <div class="w-full bg-gray-200 rounded-full mt-2">
+                        <div class=" xl:p-0.5 bg-hijau hover:bg-green-400 text-xs font-medium text-blue-100 text-center p-0.2 leading-none rounded-l-full" 
+                            style="width: 40%"> 
+                            40%
+                        </div>
+                    </div>
+
+                    <!-- PROGRESS INFO -->
+                    <div class=" xl:text-xs md:text-[11px] md:mt-2 flex justify-between mt-1 text-[10px] text-white">
+                        <p>28/30</p>
+
+                        <p>Level 6</p>
+                    </div>
+                </div>
+
+                <!-- MENU : MOBILE ONLY -->
+                <div class="sm:hidden absolute -top-4 -right-6 z-[60] p-2 mt-3 mr-4 flex flex-col items-end">
+                    <button onclick="showDropdownOptions()" class="flex flex-row justify-center w-10 px-2 py-2 text-gray-700 rounded-md shadow focus:outline-none focus:border-blue-600">
+                        <img class="md:hidden w-5 h-5 object-cover" src="../../assets/icons/Menu-right.png" alt="">
+                    </button>
+
+                    <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
+                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Podcast</a>
+                        <a href="../course/leaderboard.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Leaderboard</a>
+                        <a href="../course/profile.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Settings</a>
+                        <a href="../authentication/signin.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Logout</a>
+                    </div>
+                </div>
+
+                <!-- MENU : DESKTOP -->
+                <div class=" sm:flex sm:justify-evenly  hidden mt-3">
+                    <!-- LOGOUT -->
+                    <a href="../authentication/signin.html">
+                        <div class=" flex justify-center items-center bg-merahmuda hover:bg-pink-700 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/fi_power.png" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- ARCHIVEMENTS -->
+                    <a href="../course/leaderboard.html">
+                        <div class="flex justify-center items-center bg-hijau hover:bg-green-400 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/fi_award.png" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- PODCAST -->
+                    <a href="">
+                        <div class="flex justify-center items-center bg-blue-600 hover:bg-blue-800 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/fi_mic.png" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- SETTINGS -->
+                    <a href="../course/profile.html">
+                        <div class="flex justify-center items-center bg-violet-600 hover:bg-violet-800 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/fi_settings.png" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- DONT TOUCH! IT'S ONLY A SIZEDBOX DESIGNED TO OPTIMIZE RESPONSIVITY -->
+            <div class="DONT TOUCH ME!">
+                <div class=" sm:hidden opacity-0 mt-4  w-full">
+
+                    <!-- VIDEO -->
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe 
+                            src="" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+        
+                    <!-- TITLE & NEXT BUTTON -->
+                    <div>
+                        <div class="text-white my-[6px]">
+                            <p class=" text-sm">Dasar Bela Negara</p>
+                            <p class=" text-[9px] text-slate-400">Materi bagian dari Chapter Bela Negara</p>
+                        </div>
+        
+                        <div>
+                            <a class="bg-mainalt text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center" href=""> Next Lessons</a>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+            
+
+            <!-- LIST VIDEO -->
+            <div class=" lg:mt-7 sm:h-[60vh] sm:pr-2 pl-0 mt-3 h-[40vh] flex flex-col overflow-auto scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px] ">
+
+                <!-- LEVEL 1 -->
+                <div class="mb-6">
+                    <!-- CHAPTER NAME -->
+                    <a href="">
+                        <div class="xl:text-sm flex flex-none px-4 py-3 mb-2 text-white text-xs transition-colors bg-dashlight hover:bg-slate-700 rounded-lg">
+                            <p class="mr-2 "> Lv1 </p>
+                            <p> Bela Negara </p>
+                        </div>
+                    </a>
+
+                    <!-- CHAPTER CONTENTS -->
+                    <div>
+                        <!-- Part 1 -->
+                        <a href=""> 
+                            <div class="xl:text-sm  flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2">
+                                <img class=" mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Konsep Bela Negara </p>
+                            </div>   
+                        </a>
+
+                        <!-- Part 2-->
+                        <a href="">
+                            <div class="xl:text-sm  flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class=" mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Dasar Bela Negara </p>
+                            </div>
+                        </a>
+
+                        <!-- Part 3 -->
+                        <a href="">
+                            <div class="xl:text-sm  flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class=" mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Latihan Soal </p>
+                            </div>
+                        </a>
+
+                        <!-- Part 4 -->
+                        <a href="">
+                            <div class="xl:text-sm  flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class=" mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Rangkuman</p>
+                            </div>
+                        </a>
+
+                    </div>
+                    
+                </div>
+
+                <!-- LEVEL 2 -->
+                <div class=" mb-6">
+                    <!-- CHAPTER NAME -->
+                    <a href="">
+                        <div class="xl:text-sm flex flex-none px-4 py-3 mb-2 text-white text-xs transition-colors bg-dashlight hover:bg-slate-700 rounded-lg">
+                            <p class="mr-2 "> Lv2 </p>
+                            <p> Nasionalisme </p>
+                        </div>
+                    </a>
+
+                    <!-- CHAPTER CONTENTS -->
+                    <div>
+                        <!-- Part 1 -->
+                        <a href=""> 
+                            <div class="xl:text-sm flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2">
+                                <img class=" mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Konsep Nasionalisme </p>
+                            </div>   
+                        </a>
+
+                        <!-- Part 2-->
+                        <a href="">
+                            <div class="xl:text-sm flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class="opacity-0 mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Dasar Nasionalisme </p>
+                            </div>
+                        </a>
+
+                        <!-- Part 3 -->
+                        <a href="">
+                            <div class="xl:text-sm flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class="opacity-0 mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Latihan Soal </p>
+                            </div>
+                        </a>
+
+                        <!-- Part 4 -->
+                        <a href="">
+                            <div class="xl:text-sm flex flex-none items-center text-white hover:text-green-300 text-xs px-4 py-2 ">
+                                <img class="opacity-0 mr-2 w-5 h-5 object-cover" src="../../assets/icons/icon_checked.png" alt="">
+                                <p> Rangkuman</p>
+                            </div>
+                        </a>
+
+                    </div>
+                    
+                </div>
+
+
+                <!-- FINISH BUTTON -->
+                <a href="../course/certificate.html">
+                    <div class="xl:text-sm flex flex-none px-4 py-3 mb-4 mr-2 text-white text-xs transition-colors bg-hijau hover:bg-green-400 rounded-lg">
+                        <p class="mr-2 ">    </p>
+                        <p> Selesai </p>
+                    </div>
+                </a>
+
+                <!-- SIZEDBOX -->
+                <div class=" h-4"> </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MOBILE MENU SCRIPT -->
+    <script>
+        function showDropdownOptions() {
+            document.getElementById("options").classList.toggle("hidden");
+        }
+    </script>
+
+    <!-- MODAL TAGS-->
+    <div id="ac-wrapper" style='display:none'>
+        <div id="popup">
+
+            <!-- MODAL CONTENT -->
+            <div class="z-50 sm:left-[30vw] sm:right-[30vw] sm:top-[14vh]  modal fade fixed left-[14vw] right-[14vw] top-[25vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+                <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+                  <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-blue-900 bg-clip-padding rounded-2xl outline-none text-current">
+
+                    <!-- MODAL BODY -->
+                    <div class="modal-body relative p-4">
+
+                        <!-- HEADING -->
+                        <div class="sm:mt-[8vh] mt-[3vh]">
+                            <h1 class="text-white xl:leading-10 lg:text-3xl sm:text-2xl mt-1 text-lg font-bold text-center leading-6">
+                                Keren Kaaaaaaakk! <br>
+                                Kakak berhasil <br>
+                                menyelesaikan kelas <img class=" xl:w-12 lg:w-10 md:w-8 sm:w-6 inline w-5" src="../../assets/emoji/congrats.png" alt=""> 
+                            </h1>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-white xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-[11px] font-light text-center">
+                            Selamat kak!! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/love.png" alt="">  
+                            Perjalanan kakak tinggal dikit lagi! <br class="hidden lg:block">
+                            Jangan lupa jaga kesehatan & Berdoa yang kenceng kak! <br class="hidden lg:block">
+                            Bismillah, aku yakin kakak bisa lolos dengan skor tinggi! <br class="hidden lg:block">
+                            semangat buat tesnya besok! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/congrats.png" alt="">
+                        </p>
+
+                        <!-- BUTTONS -->
+                        <section class="mt-2 mb-5">
+                            <Button onclick="PopUp('hide');" class=" sm:text-base mt-2 mx-auto  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-10 py-[11px] rounded-full flex flex-auto justify-center" href="">
+                                Siap Lolos dengan skor tinggi!
+                            </Button>
+                        </section>
+
+                        <div class=" lg:block w-full h-6 hidden">
+
+                        </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+        </div>
+    </div>
+    
+    <!-- MODAL SCRIPT -->
+    <script type="text/javascript">
+        function PopUp(hideOrshow) {
+            if (hideOrshow == 'hide') document.getElementById('ac-wrapper').style.display = "none";
+            else document.getElementById('ac-wrapper').removeAttribute('style');
+        }
+        
+        window.onload = function () {
+            setTimeout(function () {
+                PopUp('show');
+            }, 1000);
+        }
+
+    </script>
+
+</body>
+</html>

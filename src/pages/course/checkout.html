@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+    <title>Checkout - Haycpns!</title>
+</head>
+<body class="bg-snow">
+
+    <!-- POP UP -->
+    
+    <!-- ENVELOPE IMAGE -->
+    <div class=" mt-[8vh] sm:w-[420px] sm:mx-auto flex mx-5  overflow-hidden ">
+        <img class="md:h-[13px] sm:h-[11px]" src="../../assets/illustrations/envelope.png" alt="">
+        <img class="md:h-[13px] sm:block sm:h-[11px] hidden" src="../../assets/illustrations/envelope.png" alt="">
+    </div>
+
+    <!-- RECEIPT -->
+    <div class="sm:w-96 sm:mx-auto bg-white text-grey mx-8 px-6 pt-10 pb-10 mb-20 rounded-bl-xl rounded-br-xl">
+
+        <!-- PAYMENT DETAIL -->
+        <section>
+            <h1 class="sm:text-xl font-bold mb-3">Payment</h1>
+            <div class="sm:text-sm text-xs grid grid-cols-2 gap-2 place-content-between">
+                <p class="">Harga Kelas</p>
+                <p class=" font-bold place-self-end text-violet-500">Rp. 179.000</p>
+
+                <p class="">Diskon</p>
+                <p class=" font-bold place-self-end text-pink-500"> - Rp. 50.000</p>
+    
+                <p class="">Kode Unik</p>
+                <p class=" font-bold place-self-end text-hijau">+ Rp 876</p>
+    
+                <p class="">Total Transfer</p>
+                <p class=" font-bold place-self-end ">Rp. 119.876</p>
+            </div>
+        </section>
+
+        <!-- TRANSFER DETAILS-->
+        <section>
+            <!-- TITLE -->
+            <div class="flex flex-row justify-between items-center mt-5 mb-3">
+                <h1 class=" sm:text-xl font-bold ">Transfer</h1>
+                <a class=" lg:text-sm  p-1 text-xs font-semibold text-blue-700 hover:text-blue-500" href=""> Panduan? </a>
+            </div>  
+    
+            <!-- DROPDOWN BANK OPTIONS -->
+            <div class="">
+                <button onclick="showDropdownOptions()" class="flex flex-row justify-between w-full px-2 py-2 text-gray-700 bg-white border-2 border-white rounded-2xl shadow focus:outline-none focus:border-blue-600">
+                    <span class=" text-xs lg:text-sm font-semibold select-none self-center">Ganti Pembayaran</span>
+        
+                    <svg id="arrow-down" class="hidden w-6 h-6 stroke-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
+                    <svg id="arrow-up" class="w-6 h-6 stroke-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" /></svg>
+                </button>
+                <div id="options" class="hidden w-full py-2 mt-2 bg-white rounded-2xl shadow-xl">
+                    <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Bank Mandiri</a>
+                    <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Bank Jago</a>
+                    <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Bank BCA</a>
+                </div>
+            </div>
+    
+            <!-- BANKS INFORMATION CARD -->
+            <div class=" mt-2 py-2 border-b-blue-200 border-slate-300 rounded-2xl flex flex-row items-center">
+                <img class="w-20" src="../../assets/banks/bank-1.png" alt="">
+                <div class="  text-left  ml-3 ">
+                    <p class=" mb-1 sm:text-[10px] text-[9px] font-bold py-1 px-3 rounded-lg bg-mainalt text-white">Lakukan Transfer ke</p>
+                    <p class=" ml-1 sm:text-sm text-xs font-bold ">1710006916814</p>
+                    <p class=" ml-1 sm:text-sm text-xs font-normal">a.n Nanik Sutriani</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHECKOUT BUTTONS -->
+        <section class="mt-2 ">
+          <a class="sm:text-base transition-colors bg-mainlight hover:bg-green-500 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../course/classroom.html">Buat Pesanan</a>
+          <a class=" sm:text-base mt-2  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="">Konfirmasi Pembayaran</a>
+          <a class="sm:text-base mt-2 transition-colors bg-slate-200 hover:bg-slate-500 text-xs font-medium text-slate-400 hover:text-slate-50 px-7 py-[11px] rounded-full flex flex-auto justify-center" href="">Back to Home</a>
+        </section>
+    </div>
+    
+    <script>
+        function showDropdownOptions() {
+            document.getElementById("options").classList.toggle("hidden");
+            document.getElementById("arrow-up").classList.toggle("hidden");
+            document.getElementById("arrow-down").classList.toggle("hidden");
+        }
+    </script>
+
+    <!-- MODAL TAGS -->
+    <div id="ac-wrapper" style='display:none'>
+        <div id="popup">
+
+            <!-- MODAL CONTENT -->
+            <div class=" sm:left-[30vw] sm:right-[30vw] modal fade fixed left-[14vw] right-[14vw] top-[25vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+                <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+                  <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-blue-900 bg-clip-padding rounded-2xl outline-none text-current">
+
+                    <!-- MODAL BODY -->
+                    <div class="modal-body relative p-4">
+
+                        <!-- HEADING -->
+                        <div class="sm:mt-[8vh] mt-[3vh]">
+                            <h1 class="text-white xl:text-[42px] xl:leading-10 lg:text-3xl sm:text-2xl mt-1 text-lg font-bold text-center leading-6">
+                                Satu langkah <br> lagi kak! <img class=" xl:w-12 lg:w-10 md:w-8 sm:w-6 inline w-5" src="../../assets/emoji/congrats.png" alt=""> 
+                            </h1>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <p class="text-white xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-[11px] font-light text-center">
+                            Selanjutnya kakak perlu buat pesanan untuk gabung,  <br class="hidden sm:block">
+                            & aku akan nemenin perjuangan kakak <br class="hidden sm:block">
+                            meraih skor tinggi SKD! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/love.png" alt="">
+
+                        </p>
+
+                        <!-- BUTTONS -->
+                        <section class="mt-2 mb-5">
+                            <Button onclick="PopUp('hide');" class=" sm:text-base mt-2 mx-auto  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-10 py-[11px] rounded-full flex flex-auto justify-center" href="">
+                                Baikkkk
+                            </Button>
+                        </section>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+        </div>
+    </div>
+
+    <!-- MODAL SCRIPT -->
+    <script type="text/javascript">
+        function PopUp(hideOrshow) {
+            if (hideOrshow == 'hide') document.getElementById('ac-wrapper').style.display = "none";
+            else document.getElementById('ac-wrapper').removeAttribute('style');
+        }
+        
+        window.onload = function () {
+            setTimeout(function () {
+                PopUp('show');
+            }, 1000);
+        }
+
+    </script>
+    
+</body>
+</html>

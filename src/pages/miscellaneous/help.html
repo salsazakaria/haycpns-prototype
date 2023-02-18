@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Help Center - Haycpns!</title>
+
+    <style>
+      /* Tab content - closed */
+      .tab-content {
+      max-height: 0;
+      -webkit-transition: max-height .35s;
+      -o-transition: max-height .35s;
+      transition: max-height .35s;
+      }
+      /* :checked - resize to full height */
+      .tab input:checked ~ .tab-content {
+      max-height: 100vh;
+      }
+      /* Label formatting when open */
+      .tab input:checked + label{
+      /*@apply text-xl p-5 border-l-2 border-indigo-500 bg-gray-100 text-indigo*/
+      font-size: 1.25rem; /*.text-xl*/
+      padding: 1.25rem; /*.p-5*/
+      border-left-width: 2px; /*.border-l-2*/
+      border-color: #6574cd; /*.border-indigo*/
+      background-color: #0F172A; /*.bg-dashside */
+      color: #FBFCFD; /*.snow-white*/
+      }
+      /* Icon */
+      .tab label::after {
+      float:right;
+      right: 0;
+      top: 0;
+      display: block;
+      width: 1.5em;
+      height: 1.5em;
+      line-height: 1.5;
+      font-size: 1.25rem;
+      text-align: center;
+      -webkit-transition: all .35s;
+      -o-transition: all .35s;
+      transition: all .35s;
+      }
+      /* Icon formatting - closed */
+      .tab input[type=checkbox] + label::after {
+      content: "+";
+      font-weight:bold; /*.font-bold*/
+      border-width: 1px; /*.border*/
+      border-radius: 9999px; /*.rounded-full */
+      border-color: #b8c2cc; /*.border-grey*/
+      }
+      .tab input[type=radio] + label::after {
+      content: "\25BE";
+      font-weight:bold; /*.font-bold*/
+      border-width: 1px; /*.border*/
+      border-radius: 9999px; /*.rounded-full */
+      border-color: #b8c2cc; /*.border-grey*/
+      }
+      /* Icon formatting - open */
+      .tab input[type=checkbox]:checked + label::after {
+      transform: rotate(315deg);
+      background-color: #6574cd; /*.bg-indigo*/
+      color: #f8fafc; /*.text-grey-lightest*/
+      }
+      .tab input[type=radio]:checked + label::after {
+      transform: rotateX(180deg);
+      background-color: #6574cd; /*.bg-indigo*/
+      color: #f8fafc; /*.text-grey-lightest*/
+      }
+   </style>
+
+</head>
+
+<body class=" bg-main scrollbar scrollbar-thumb-blue-50 scrollbar-track-white scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+    <!-- HERO -->
+    <section class=" lg:rounded-b-[50px] pb-5 bg-main  w-full rounded-b-3xl">
+
+        <!-- BG -->
+        <div class="absolute right-0">
+            <img class="w-full h-80 sm:h-[400px] md:h-[480px] lg:h-[530px] object-cover" src="../../assets/illustrations/BG.png" alt="" >
+        </div>
+
+        <!-- NAV MOBILE -->
+        <div class="md:hidden absolute z-50 top-0 right-0 p-2 mt-4 mr-4 flex flex-col items-end">
+          <button onclick="showDropdownOptions()" class="flex flex-row justify-center w-10 px-2 py-2 text-gray-700 rounded-md shadow focus:outline-none focus:border-blue-600">
+              <img class="md:hidden w-5 h-5 object-cover" src="../../assets/icons/Menu-right.png" alt="">
+          </button>
+
+          <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
+            <a href="../miscellaneous/social.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Sosmed</a>
+            <a href="../miscellaneous/help.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Tanya Tanya</a>
+            <a href="../course/classlocked.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Kelas</a>
+            <a href="../authentication/signin.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Masuk</a>
+            <a href="../authentication/signup.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Daftar</a>
+          </div>
+        </div>
+
+        <!-- NAV DESKTOP -->
+        <section class=" xl:px-40 lg:px-36 px-8 pt-6 flex justify-between items-center">
+            <!-- LOGO -->
+            <a class="relative" href="../index.html">
+              <img class="lg:w-20 w-16" src="../../assets/logos/logo.png" alt="">
+            </a>
+            
+            <div class="hidden md:relative md:flex md:flex-row md:items-center gap-2 ">
+              <a class="mx-2 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="../course/classlocked.html">Kelas</a>
+              <a class="mx-2 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="help.html">Tanya Tanya</a>
+              <a class="ml-2 mr-4 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="social.html">Sosmed</a>
+
+              <a class="relative bg-mainlight hover:bg-green-400 transition-colors text-sm font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../authentication/signin.html"> Masuk</a>
+              <a class="relative bg-white hover:bg-green-400 transition-colors text-sm font-medium text-blue-800 hover:text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../authentication/signup.html"> Daftar</a>
+            </div>
+            
+        </section>
+
+        <!-- HERO -->
+        <div class="flex lg:mt-6 ">
+          
+          <!-- HERO MESSAGE-->
+          <div class="lg:ml-36 sm:ml-12 sm:mt-14 px-8 pt-2 pb-2 text-white font-poppins ">
+
+            <!-- HERO TEXTS -->
+              <h1 class="xl:text-[42px] xl:leading-10 mt-1 text-4xl font-bold ">
+                 Halo, Kak! <br> Ada yang bisa <br> aku bantu? <img class=" xl:w-12 lg:w-10 md:w-8 sm:w-6 inline w-8" src="../../assets/emoji/hmmm.png" alt="">
+              </h1>
+              <p class="xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-xs font-light">
+                Jangan sungkat buat chat aku, yah!
+                aku pasti akan jawab <img class=" sm:w-6  inline w-5" src="../../assets/emoji/love.png" alt="">
+              </p>
+              
+
+              <!-- BUTTON CTA MOBILE -->
+              <div class="mt-6 md:hidden">
+                  <a class="lg:text-base relative bg-green-500 hover:bg-violet-700 transition-colors text-white font-medium px-8 py-[11px] rounded-full flex flex-auto justify-center" href=""> Chat Salsa</a>
+              </div>
+              <!-- BUTTON CTA DESKTOP-->
+              <div class="hidden md:block mt-6">
+                <a class="lg:text-base relative bg-green-500 hover:bg-violet-700 transition-colors text-white px-7 py-[11px] rounded-full font-medium" href=""> Chat Salsa</a>
+              </div>
+
+          </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+    <div class=" relative mx-7 mb-5">
+      <div class="bg-dashside sm:mx-auto sm:mt-8 sm:w-[86vw] w-full h-full rounded-3xl p-4">
+
+        <!-- TITLE -->
+        <p class="mt-3 text-white text-center text-lg font-semibold mb-2">Pertanyaan Umum</p>
+
+        <!-- QUESTIONS LIST -->
+        <div class="w-full  mx-auto p-4">
+            <div class="shadow-md">
+              
+              <!-- FAQ : 1 -->
+              <div class="mb-3 tab w-full overflow-hidden bg-dashlight rounded-2xl border-t">
+                  <input class="absolute opacity-0" id="tab-single-one" type="radio" name="tabs2">
+                  <label class="block p-5 leading-normal cursor-pointer text-white" for="tab-single-one">Label One</label>
+                  <div class="tab-content overflow-hidden border-l-2 bg-gray-100 border-indigo-500 leading-normal">
+                    <p class="p-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur, architecto, explicabo perferendis nostrum, maxime impedit atque odit sunt pariatur illo obcaecati soluta molestias iure facere dolorum adipisci eum? Saepe, itaque.</p>
+                  </div>
+              </div>
+
+              <!-- FAQ : 2 -->
+              <div class="mb-3 tab w-full overflow-hidden bg-dashlight rounded-2xl border-t">
+                <input class="absolute opacity-0" id="tab-single-two" type="radio" name="tabs2">
+                <label class="block p-5 leading-normal cursor-pointer text-white" for="tab-single-two">Label One</label>
+                <div class="tab-content overflow-hidden border-l-2 bg-gray-100 border-indigo-500 leading-normal">
+                  <p class="p-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur, architecto, explicabo perferendis nostrum, maxime impedit atque odit sunt pariatur illo obcaecati soluta molestias iure facere dolorum adipisci eum? Saepe, itaque.</p>
+                </div>
+            </div>
+
+            </div>
+        </div>
+
+      </div>
+    </div>
+
+  <script>
+    function showDropdownOptions() {
+        document.getElementById("options").classList.toggle("hidden");
+    }
+  </script>
+
+  <script>
+    /* Optional Javascript to close the radio button version by clicking it again */
+    var myRadios = document.getElementsByName('tabs2');
+    var setCheck;
+    var x = 0;
+    for(x = 0; x < myRadios.length; x++){
+        myRadios[x].onclick = function(){
+            if(setCheck != this){
+                setCheck = this;
+            }else{
+                this.checked = false;
+                setCheck = null;
+        }
+        };
+    }
+  </script>
+
+</body>
+</html>

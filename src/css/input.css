@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    body {
+        font-family: 'Poppins', sans-serif;
+    }
+}
+
+@layer components{
+    .btn {
+        @apply text-2xl ;
+    }
+}
+
+@layer utilities {
+    /* Chrome, Safari and Opera : no-scrollbar overflow-y-auto */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none; /* IE and Edge */
+      scrollbar-width: none; /* Firefox */
+    }
+
+    /* iOS-like scrollbar : ios-scroll-size ios-scroll-track ios-scroll-thumb*/
+    .ios-scroll-size::-webkit-scrollbar {
+        width: 12px;
+    }
+
+    .ios-scroll-track::-webkit-scrollbar-track {
+        -webkit-box-shadow: inset 0 0 6px     rgba(0,0,0,0.3); 
+        border-radius: 10px;
+    }
+
+    .ios-scroll-thumb::-webkit-scrollbar-thumb {
+        border-radius: 10px;
+        -webkit-box-shadow: inset 0 0 6px     rgba(0,0,0,0.5); 
+    }
+
+}

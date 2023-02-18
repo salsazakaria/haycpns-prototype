@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Manage Course - Haycpns!</title>
+    
+</head>
+<body class="bg-dashbgdark scrollbar scrollbar-thumb-blue-50 scrollbar-track-white scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+<!-- DASHBOARD -->
+<div class="flex flex-none">
+
+    <!-- DOCK -->
+    <div class=" xl:w-[23vw] lg:w-[25vw] sm:px-7 sm:my-auto sm:relative sm:-bottom-2 sm:mt-7 sm:flex-col sm:w-[30vw] sm:h-[90vh] sm:justify-start sm:items-start sm:rounded-3xl sm:mx-5 fixed bottom-5 flex flex-row justify-between items-center w-[90vw] mx-[5vw] px-5 py-3 bg-dashside rounded-2xl">
+
+        <!-- PROFILE -->
+        <div class="sm:mt-10 sm:mb-8 sm:flex sm:flex-col sm:justify-center sm:mx-auto sm:items-center hidden">
+            <!-- AVATAR -->
+            <img class=" xl:w-[70px] lg:w-16 w-14 object-cover" src="../../assets/avatars/avatar-1.png" alt="">
+
+            <!-- NAME -->
+            <P class="xl:text-base text-sm text-white mt-2">Salsa Zakaria</P>
+
+            <!-- EMAIL -->
+            <P class="text-xs mb-1 text-slate-400">Salsa@haycpns.com</P>
+
+            <!-- EDIT PROFILE -->
+            <a class=" text-[10px] font-semibold mt-1 px-2 py-1 transition-colors bg-main hover:bg-violet-600 text-white rounded-lg" href="profile.html">Edit Profile</a>
+
+        </div>
+
+        <!-- HOME : MANAGE USERS -->
+        <a class=" sm:my-2 flex flex-row" href="users.html">
+            <svg class=" md:w-6 w-5  " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 14.5H14V21.5H21V14.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 14.5H3V21.5H10V14.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 3.5H14V10.5H21V3.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 3.5H3V10.5H10V3.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-3 transition-colors hover:text-cyan-300">Users</p>
+        </a>
+
+        <!-- COURSE -->
+        <a class=" sm:my-2 flex flex-row" href="course.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="stroke-cyan-500" d="M21 4.5H3C1.89543 4.5 1 5.39543 1 6.5V18.5C1 19.6046 1.89543 20.5 3 20.5H21C22.1046 20.5 23 19.6046 23 18.5V6.5C23 5.39543 22.1046 4.5 21 4.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="stroke-cyan-500" d="M1 10.5H23" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>  
+            <p class="xl:text-[15px] sm:block hidden text-sm text-white my-auto ml-3 transition-colors hover:text-green-400">Course</p>
+        </a>
+
+        <!-- STORE -->
+        <a class=" sm:my-2 flex flex-row" href="storefront.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 2.5L3 6.5V20.5C3 21.0304 3.21071 21.5391 3.58579 21.9142C3.96086 22.2893 4.46957 22.5 5 22.5H19C19.5304 22.5 20.0391 22.2893 20.4142 21.9142C20.7893 21.5391 21 21.0304 21 20.5V6.5L18 2.5H6Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 10.5C16 11.5609 15.5786 12.5783 14.8284 13.3284C14.0783 14.0786 13.0609 14.5 12 14.5C10.9391 14.5 9.92172 14.0786 9.17157 13.3284C8.42143 12.5783 8 11.5609 8 10.5" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3 6.5H21" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg> 
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-3 transition-colors hover:text-violet-400">Storefront</p>
+        </a>
+
+        <!-- LEADERBOARD -->
+        <a class=" sm:my-2 flex flex-row" href="leaderboard.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_529_4069)">
+                <path class="" d="M12 15.5C15.866 15.5 19 12.366 19 8.5C19 4.63401 15.866 1.5 12 1.5C8.13401 1.5 5 4.63401 5 8.5C5 12.366 8.13401 15.5 12 15.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="" d="M8.21 14.39L7 23.5L12 20.5L17 23.5L15.79 14.38" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_529_4069">
+                <rect width="24" height="24" fill="white" transform="translate(0 0.5)"/>
+                </clipPath>
+                </defs>
+            </svg>     
+            <p class=" xl:text-[15px] sm:block hidden text-sm text-slate-400  my-auto ml-3 transition-colors hover:text-blue-400">Leaderboard</p>
+        </a>
+
+        <!-- LOGOUT -->
+        <a class=" sm:my-2 flex flex-row" href="../authentication/signin.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.3601 7.14001C19.6185 8.3988 20.4754 10.0025 20.8224 11.7482C21.1694 13.494 20.991 15.3034 20.3098 16.9478C19.6285 18.5921 18.4749 19.9976 16.9949 20.9864C15.515 21.9752 13.775 22.5029 11.9951 22.5029C10.2152 22.5029 8.47527 21.9752 6.99529 20.9864C5.51532 19.9976 4.36176 18.5921 3.68049 16.9478C2.99921 15.3034 2.82081 13.494 3.16784 11.7482C3.51487 10.0025 4.37174 8.3988 5.63012 7.14001" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 2.5V12.5" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>      
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-3 transition-colors hover:text-pink-400">Logout</p>
+        </a>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class=" sm:mt-9 sm:w-full sm:mr-5 sm:ml-0 sm:rounded-2xl mx-auto">
+        <!-- HEADER -->
+        <div class=" lg:w-[72vw] sm:pt-6 pt-3 pb-4 flex mt-1 justify-between items-center">
+            <!-- TITLE -->
+            <div class=" lg ml-1 flex flex-col ">
+                <p class=" lg:text-2xl sm:text-xl text-white">Manage Course</p>
+                <p class=" lg:mt-1 text-xs text-slate-400">Atur Konten Kursus</p>
+            </div>
+            
+            <a href="inputs/edit_podcast.html" class="lg:text-sm sm:w-36 text-white font-semibold text-xs w-20 flex flex-none justify-center items-center transition-colors bg-orange-500 hover:bg-orange-600  focus:bg-indigo-400 rounded-lg px-4 py-3 mx-3 my-2">
+                <img class="sm:block hidden mr-2 w-4" src="../../assets/icons/Edit.svg" alt="">
+                <span class=" sm:block hidden">Edit </span>
+                 Podcast
+            </a>
+        </div>
+
+        <!-- CHAPTERS & LESSONS -->
+        <div class="sm:w-full rounded-2xl w-[88vw] h-[72vh] overflow-auto scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px]">
+            <div class="flex flex-col justify-center">
+
+                <!-- ADD CHAPTER FORM -->
+                <div class="lg:w-[72vw] flex w-full bg-dashside py-1 rounded-2xl mt-4">
+
+                    <!-- FIELDS -->
+                    <form class="flex md:flex-row flex-col justify-center items-center mb-3 p-3 w-full" action="#" method="POST">
+                        
+                        <input type="text" name="" id="" placeholder="Masukkan Judul Chapter" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete>
+
+                        <!-- SUBMIT -->
+                        <button type="submit" 
+                                class=" flex flex-none h-11 text-xs md:w-[20vw] w-full mx-4 px-4 items-center justify-center 
+                                        transition-colors bg-main hover:bg-green-500
+                                        focus:bg-indigo-400 text-white rounded-lg
+                                         font-semibold md:mt-0 mt-4">
+                                        <img class="mr-2 w-4" src="../../assets/icons/Plus.svg" alt=""> 
+                                        Tambah Chapter
+                        </button>
+
+                    </form>
+    
+                </div>
+
+                <!-- CHAPTERS -->
+                <div class="lg:w-[72vw]">
+
+                    <!-- CHAPTER 1 -->
+                    <div class="bg-dashside w-full rounded-xl mt-3 p-4">
+
+                        <!-- TITLE & NAVIGATION -->
+                        <div class=" flex flex-col sm:flex-row justify-between">
+                            <!-- CHAPTER TITLE -->
+                            <p class=" sm:text-lg text-base text-white">Bela Negara</p>
+
+                            <!-- CHAPTER NAVIGATION -->
+                            <div class=" relative mt-1 flex flex-row ">
+                                <!-- SHOW CHAPTER'S LESSONS-->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-slate-700 hover:bg-slate-800 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/show.svg" alt="">
+                                </a>
+
+                                <!-- ADD CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Plus.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
+                                </a>
+
+                                <!-- DELETE CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-pink-500 hover:bg-pink-600 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Delete.svg" alt="">
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <!-- LESSONS-->
+                        <div>
+
+                            <!-- LESSONS 1 -->
+                            <div class="sm:flex-row flex flex-col justify-between w-full p-2 bg-dashlight mt-4 rounded-lg">
+
+                                <div class="flex items-center ">
+                                    <!-- TYPE -->
+                                    <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">video</span>
+
+                                    <!-- TITLE -->
+                                    <p class="text-sm text-white">Bela Negara</p>
+                                </div>                   
+
+                                <!-- LESSON NAVIGATION -->
+                                <div class="mt-1 flex flex-row place-self-end ">
+
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
+                                    </a>
+    
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
+                                    </a>
+    
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
+                                    </a>
+    
+                                    <!-- DELETE CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-pink-500 hover:bg-pink-600 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Delete.svg" alt="">
+                                    </a>
+    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CHAPTER 2 -->
+                    <div class="bg-dashside w-full rounded-xl mt-3 p-4">
+
+                        <!-- TITLE & NAVIGATION -->
+                        <div class=" flex flex-col sm:flex-row justify-between">
+                            <!-- CHAPTER TITLE -->
+                            <p class=" sm:text-lg text-base text-white">Bela Negara</p>
+
+                            <!-- CHAPTER NAVIGATION -->
+                            <div class=" relative mt-1 flex flex-row ">
+                                <!-- SHOW CHAPTER'S LESSONS-->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-slate-700 hover:bg-slate-800 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/show.svg" alt="">
+                                </a>
+
+                                <!-- ADD CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Plus.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
+                                </a>
+
+                                <!-- MOVE UP CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
+                                </a>
+
+                                <!-- DELETE CHAPTER -->
+                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-pink-500 hover:bg-pink-600 p-1 rounded-lg" href="">
+                                    <img class=" w-4 object-cover" src="../../assets/icons/Delete.svg" alt="">
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <!-- LESSONS-->
+                        <div>
+
+                            <!-- LESSONS 1 -->
+                            <div class="sm:flex-row flex flex-col justify-between w-full p-2 bg-dashlight mt-4 rounded-lg">
+
+                                <div class="flex items-center ">
+                                    <!-- TYPE -->
+                                    <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">link</span>
+
+                                    <!-- TITLE -->
+                                    <p class="text-sm text-white">Rangkuman</p>
+                                </div>                   
+
+                                <!-- LESSON NAVIGATION -->
+                                <div class="mt-1 flex flex-row place-self-end ">
+
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
+                                    </a>
+    
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
+                                    </a>
+    
+                                    <!-- MOVE UP CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
+                                    </a>
+    
+                                    <!-- DELETE CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-pink-500 hover:bg-pink-600 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Delete.svg" alt="">
+                                    </a>
+    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+            
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

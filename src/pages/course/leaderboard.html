@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Papan Peringkat - Haycpns!</title>
+</head>
+<body class="bg-dashbgdark scrollbar scrollbar-thumb-blue-50 scrollbar-track-white scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+<!-- HEADER -->
+<div class="lg:w-[1200px] sm:mx-auto p-6 flex ">
+
+    <!-- BACK -->
+    <a href="classroom.html">
+        <div class=" transition-colors bg-main hover:bg-violet-700 w-10 h-10 rounded-md flex justify-center items-center">
+            <img class=" w-6 h-6 object-cover" src="../../assets/icons/icon_back.png" alt="">
+        </div>
+    </a>
+
+    <!-- TITLE -->
+    <div class="ml-3 flex flex-col ">
+        <p class="text-white">Leaderboard</p>
+        <p class="text-xs text-slate-400">Ranking Progress Belajar</p>
+    </div>
+
+</div>
+
+<!-- TABLE 1 & TABLE 2 -->
+<section class=" md:w-[1200px] md:mx-auto md:flex md:flex-row-reverse ">
+
+    <!-- TABLE 1 : PASUKAN ALUMNI -->
+    <div class=" md:mt-0 md:w-[380px] md:h-[80vh] p-2 h-[230px] overflow-auto bg-dashside mx-4 rounded-lg scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px]">
+        
+        <!-- TABLE TITLE -->
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-mainalt rounded-md">Pasukan Alumni</p>
+
+        <!-- TABLE LIST -->
+        <table class="flex flex-col mx-3 border-separate text-white ">
+            
+            <tbody>
+                <!-- ALUMNI 1 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-3.png">
+                            <div class="md:text-sm ml-2 text-xs">Ria Indriani</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class=" text-xs bg-mainalt p-1 font-semibold text-gray-50 rounded-md px-2">Polstat STIS</span>
+                    </td>
+
+                </tr>
+
+                <!-- ALUMNI 2 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-1.png">
+                            <div class="md:text-sm ml-2 text-xs">Ana Setiana</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class="text-xs bg-mainalt p-1 font-semibold text-gray-50 rounded-md px-2">Polstat STIS</span>
+                    </td>
+
+                </tr>
+
+                <!-- ALUMNI 3 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-2.png">
+                            <div class="md:text-sm ml-2 text-xs">Aliza Ananda</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class="text-xs bg-mainalt p-1 font-semibold text-gray-50 rounded-md px-2">Poltekim</span>
+                    </td>
+
+                </tr>
+
+                <!-- ALUMNI 3 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-3.png">
+                            <div class="md:text-sm ml-2 text-xs">Siti Solikhah</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class="text-xs bg-mainalt p-1 font-semibold text-gray-50 rounded-md px-2">Kemenkeu</span>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-dashlight rounded-md">242 Alumni Lainya</p>
+
+        <!-- SIZEDBOX -->
+        <div class="h-2 w-full"></div>
+    </div>
+
+    <!-- TABLE 2 : PASUKAN SIAP SELEKSI -->
+    <div class=" md:mt-0 md:w-[380px] md:h-[80vh] mt-4 p-2 h-[230px] overflow-auto bg-dashside mx-4 rounded-lg scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px]">
+        
+        <!-- TABLE TITLE -->
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-green-500 rounded-md">Pasukan Siap Seleksi</p>
+
+        <!-- TABLE LIST -->
+        <table class="flex flex-col mx-3 border-separate text-white ">
+            
+            <tbody>
+                <!-- PEJUANG 1 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-5.png">
+                            <div class="md:text-sm ml-2 text-xs">Elon Musk</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class=" text-xs bg-green-500 p-1 font-semibold text-gray-50 rounded-md px-2">Siap Seleksi</span>
+                    </td>
+
+                </tr>
+                
+                <!-- PEJUANG 2 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-9.png">
+                            <div class="md:text-sm ml-2 text-xs">Ganjar Pranowo</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class=" text-xs bg-green-500 p-1 font-semibold text-gray-50 rounded-md px-2">Siap Seleksi</span>
+                    </td>
+
+                </tr>
+ 
+
+            </tbody>
+
+        </table>
+
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-dashlight rounded-md">321 Pejuang Lainya</p>
+
+        <!-- SIZEDBOX -->
+        <div class="h-2 w-full"></div>
+    </div>
+
+    <!-- TABLE 3 : RANGKING PROGRESS BELAJAR -->
+    <div class=" md:mt-0 md:w-[380px] md:h-[80vh] mt-4 p-2 h-[230px] overflow-auto bg-dashside mx-4 rounded-lg scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px]">
+        
+        <!-- TABLE TITLE -->
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-pink-600 rounded-md">Ranking Progress Belajar</p>
+
+        <!-- TABLE LIST -->
+        <table class="flex flex-col mx-3 border-separate text-white ">
+            
+            <tbody>
+                <!-- PEJUANG 1 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-5.png">
+                            <div class="md:text-sm ml-2 text-xs">Elon Musk</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class=" text-xs bg-pink-600 p-1 font-semibold text-gray-50 rounded-md px-2">Belum Siap</span>
+                    </td>
+
+                </tr>
+                
+                <!-- PEJUANG 2 -->
+                <tr class=" flex flex-row justify-between items-center">
+
+                    <!-- PROFILE -->
+                    <td class="py-1 px-3 justify-between">
+                        <div class="flex flex-row items-center">
+                            <img class="rounded-full h-8 w-8 object-cover" src="../../assets/avatars/avatar-9.png">
+                            <div class="md:text-sm ml-2 text-xs">Ganjar Pranowo</div>
+                        </div>
+                    </td>
+
+                    <!-- INSTANSI -->
+                    <td>
+                        <span class=" text-xs bg-pink-600 p-1 font-semibold text-gray-50 rounded-md px-2">Belum Siap</span>
+                    </td>
+
+                </tr>
+ 
+
+            </tbody>
+
+        </table>
+
+        <p class="text-center text-sm font-semibold py-2 mx-3 my-3 text-white bg-dashlight rounded-md">321 Pejuang Lainya</p>
+
+        <!-- SIZEDBOX -->
+        <div class="h-2 w-full"></div>
+    </div>
+
+</section>
+
+<!-- SIZEDBOX -->
+<div class="w-full h-7"></div>
+
+</body>
+</html>

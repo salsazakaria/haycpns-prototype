@@ -157,7 +157,7 @@
                                 </a>
 
                                 <!-- ADD CHAPTER -->
-                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg" href="">
+                                <a onclick="PopUp1('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg">
                                     <img class=" w-4 object-cover" src="../../assets/icons/Plus.svg" alt="">
                                 </a>
 
@@ -171,8 +171,8 @@
                                     <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
                                 </a>
 
-                                <!-- MOVE UP CHAPTER -->
-                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                <!-- EDIT CHAPTER -->
+                                <a onclick="PopUp2('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" >
                                     <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
                                 </a>
 
@@ -191,28 +191,66 @@
                             <div class="sm:flex-row flex flex-col justify-between w-full p-2 bg-dashlight mt-4 rounded-lg">
 
                                 <div class="flex items-center ">
-                                    <!-- TYPE -->
+                                    <!-- LESSONS TYPE -->
                                     <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">video</span>
 
-                                    <!-- TITLE -->
+                                    <!-- LESSONS TITLE -->
                                     <p class="text-sm text-white">Bela Negara</p>
                                 </div>                   
 
                                 <!-- LESSON NAVIGATION -->
                                 <div class="mt-1 flex flex-row place-self-end ">
 
-                                    <!-- MOVE UP CHAPTER -->
+                                    <!-- MOVE UP LESSONS -->
                                     <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
                                     </a>
     
-                                    <!-- MOVE UP CHAPTER -->
+                                    <!-- MOVE UP LESSONS -->
                                     <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
                                     </a>
     
-                                    <!-- MOVE UP CHAPTER -->
-                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                    <!-- EDIT LESSONS -->
+                                    <a onclick="PopUp1('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
+                                    </a>
+    
+                                    <!-- DELETE CHAPTER -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-pink-500 hover:bg-pink-600 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Delete.svg" alt="">
+                                    </a>
+    
+                                </div>
+
+                            </div>
+
+                            <!-- LESSONS 2 -->
+                            <div class="sm:flex-row flex flex-col justify-between w-full p-2 bg-dashlight mt-4 rounded-lg">
+
+                                <div class="flex items-center ">
+                                    <!-- LESSONS TYPE -->
+                                    <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">link</span>
+
+                                    <!-- LESSONS TITLE -->
+                                    <p class="text-sm text-white">Rangkuman</p>
+                                </div>                   
+
+                                <!-- LESSON NAVIGATION -->
+                                <div class="mt-1 flex flex-row place-self-end ">
+
+                                    <!-- MOVE UP LESSONS -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
+                                    </a>
+    
+                                    <!-- MOVE UP LESSONS -->
+                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
+                                        <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
+                                    </a>
+    
+                                    <!-- EDIT LESSONS -->
+                                    <a onclick="PopUp1('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
                                     </a>
     
@@ -229,13 +267,13 @@
 
                     </div>
 
-                    <!-- CHAPTER 2 -->
+                    <!-- CHAPTER 1 -->
                     <div class="bg-dashside w-full rounded-xl mt-3 p-4">
 
                         <!-- TITLE & NAVIGATION -->
                         <div class=" flex flex-col sm:flex-row justify-between">
                             <!-- CHAPTER TITLE -->
-                            <p class=" sm:text-lg text-base text-white">Bela Negara</p>
+                            <p class=" sm:text-lg text-base text-white">Pancasila</p>
 
                             <!-- CHAPTER NAVIGATION -->
                             <div class=" relative mt-1 flex flex-row ">
@@ -245,7 +283,7 @@
                                 </a>
 
                                 <!-- ADD CHAPTER -->
-                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg" href="">
+                                <a onclick="PopUp1('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-mainalt hover:bg-main p-1 rounded-lg">
                                     <img class=" w-4 object-cover" src="../../assets/icons/Plus.svg" alt="">
                                 </a>
 
@@ -259,8 +297,8 @@
                                     <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
                                 </a>
 
-                                <!-- MOVE UP CHAPTER -->
-                                <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                <!-- EDIT CHAPTER -->
+                                <a onclick="PopUp2('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" >
                                     <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
                                 </a>
 
@@ -279,28 +317,28 @@
                             <div class="sm:flex-row flex flex-col justify-between w-full p-2 bg-dashlight mt-4 rounded-lg">
 
                                 <div class="flex items-center ">
-                                    <!-- TYPE -->
-                                    <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">link</span>
+                                    <!-- LESSONS TYPE -->
+                                    <span class="p-1 mr-2 bg-dashbg font-semibold text-slate-500 text-xs rounded-md">video</span>
 
-                                    <!-- TITLE -->
-                                    <p class="text-sm text-white">Rangkuman</p>
+                                    <!-- LESSONS TITLE -->
+                                    <p class="text-sm text-white">Bela Negara</p>
                                 </div>                   
 
                                 <!-- LESSON NAVIGATION -->
                                 <div class="mt-1 flex flex-row place-self-end ">
 
-                                    <!-- MOVE UP CHAPTER -->
+                                    <!-- MOVE UP LESSONS -->
                                     <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Back.svg" alt="">
                                     </a>
     
-                                    <!-- MOVE UP CHAPTER -->
+                                    <!-- MOVE UP LESSONS -->
                                     <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-violet-600 hover:bg-violet-700 p-1 rounded-lg" href="">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Back-1.svg" alt="">
                                     </a>
     
-                                    <!-- MOVE UP CHAPTER -->
-                                    <a class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg" href="">
+                                    <!-- EDIT LESSONS -->
+                                    <a onclick="PopUp1('show');" class=" flex justify-center items-center mr-1 w-6 transition-colors bg-green-500 hover:bg-green-600 p-1 rounded-lg">
                                         <img class=" w-4 object-cover" src="../../assets/icons/Edit.svg" alt="">
                                     </a>
     
@@ -326,6 +364,169 @@
 
     </div>
 
+</div>
+
+<!-- MODAL : ADD & UPDATE LESSONS -->
+<div>
+    <!-- MODAL TAGS-->
+    <div id="ac-wrapper-1" style='display:none'>
+        <div id="popup">
+
+            <!-- MODAL CONTENT -->
+            <div class="lg:left-[35vw] lg:right-[35vw] sm:left-[30vw] sm:right-[30vw] modal fade fixed left-[14vw] right-[14vw] top-[20vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+                <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+                    <div class="modal-content border-none shadow-2xl relative flex flex-col w-full pointer-events-auto bg-dashside bg-clip-padding rounded-2xl outline-none text-current">
+
+                    <!-- MODAL BODY -->
+                    <div class="modal-body relative p-0">
+
+                        <!-- HEADER -->
+                        <div class=" sm:mx-auto  flex flex-col mx-0 pb-0 bg-dashside rounded-lg">
+                            <div class=" xl:ml-[4vw] lg:ml-[2vw] md:ml-[2vw] sm:ml-2 px-6 pb-3 pt-6 flex ">
+                                <!-- BACK -->
+                                <a onclick="PopUp1('hide');"">
+                                    <div class=" transition-colors bg-main hover:bg-violet-700 w-10 h-10 rounded-md flex justify-center items-center">
+                                        <img class=" w-6 h-6 object-cover" src="../../assets/icons/icon_back.png" alt="">
+                                    </div>
+                                </a>
+
+
+                                <!-- TITLE -->
+                                <div class="ml-3 flex flex-col ">
+                                    <p class="text-white">Lessons</p>
+                                    <p class="text-xs text-slate-400">Add atau Edit Lessons</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- FORM -->
+                        <div class=" sm:mx-auto sm:items-center flex flex-col mx-0 px-6 pb-5 bg-dashside rounded-lg">
+                            <!-- FIELDS -->
+                            <form class="mb-3" action="#" method="POST">
+                                
+                                <!-- INPUTS -->
+                                <div class="mb-3 ">
+                                    <label class="block text-xs text-gray-300">Judul Konten</label>
+                                    <input type="text" name="" id="" placeholder="Masukkan Judul Konten" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                                </div>
+
+                                <!-- INPUTS -->
+                                <div class="mb-3 flex">
+                                    <div class="mr-3 flex">
+                                        <input id="content-type-video" value="content-type-video" class="self-center mr-2" type="radio" name="content-type" >
+                                        <label for="content-type-video" class="block text-xs text-gray-300">video</label> 
+                                    </div>
+    
+                                    <!-- INPUTS -->
+                                    <div class=" flex">
+                                        <input id="content-type-link" value="content-type-link" class="self-center mr-2" type="radio" name="content-type" >
+                                        <label for="content-type-link" class="block text-xs text-gray-300">Link</label> 
+                                    </div>
+                                </div>
+
+
+                                <!-- INPUTS -->
+                                <div class="mb-3 ">
+                                    <label class="block text-xs  text-gray-300">Link</label>
+                                    <input type="text" name="" id="" placeholder="Masukkan Link" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                                </div>
+
+                                <!-- SUBMIT -->
+                                <button type="submit" class=" text-xs w-full block transition-colors bg-main hover:bg-green-500  focus:bg-indigo-400 text-white rounded-lg
+                                        px-4 py-3 mt-3">Simpan
+                                </button>
+
+                            </form>
+
+                        </div>
+                    </div>
+
+                    </div>
+                </div>
+                </div>
+        </div>
+    </div>
+
+    <!-- MODAL SCRIPT-->
+    <script type="text/javascript">
+        function PopUp1(hideOrshow) {
+            if (hideOrshow == 'hide') document.getElementById('ac-wrapper-1').style.display = "none";
+            else document.getElementById('ac-wrapper-1').removeAttribute('style');
+        }
+
+    </script>
+</div>
+
+<!-- MODAL : UPDATE CHAPTERS -->
+<div>
+    <!-- MODAL TAGS-->
+    <div id="ac-wrapper-2" style='display:none'>
+        <div id="popup">
+
+            <!-- MODAL CONTENT -->
+            <div class="lg:left-[35vw] lg:right-[35vw] sm:left-[30vw] sm:right-[30vw] modal fade fixed left-[14vw] right-[14vw] top-[20vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+                <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+                    <div class="modal-content border-none shadow-2xl relative flex flex-col w-full pointer-events-auto bg-dashside bg-clip-padding rounded-2xl outline-none text-current">
+
+                    <!-- MODAL BODY -->
+                    <div class="modal-body relative p-0">
+
+                        <!-- HEADER -->
+                        <div class=" sm:mx-auto  flex flex-col mx-0 pb-0 bg-dashside rounded-lg">
+                            <div class=" xl:ml-[4vw] lg:ml-[2vw] md:ml-[2vw] sm:ml-2 px-6 pb-3 pt-6 flex ">
+                                <!-- BACK -->
+                                <a onclick="PopUp2('hide');"">
+                                    <div class=" transition-colors bg-main hover:bg-violet-700 w-10 h-10 rounded-md flex justify-center items-center">
+                                        <img class=" w-6 h-6 object-cover" src="../../assets/icons/icon_back.png" alt="">
+                                    </div>
+                                </a>
+
+
+                                <!-- TITLE -->
+                                <div class="ml-3 flex flex-col ">
+                                    <p class="text-white">Chapters</p>
+                                    <p class="text-xs text-slate-400">Edit Chapter</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- FORM -->
+                        <div class=" sm:mx-auto sm:items-center flex flex-col mx-0 px-6 pb-5 bg-dashside rounded-lg">
+                            <!-- FIELDS -->
+                            <form class="mb-3" action="#" method="POST">
+                                
+                                <!-- INPUTS -->
+                                <div class="mb-3 ">
+                                    <label class="block text-xs text-gray-300">Judul Konten</label>
+                                    <input type="text" name="" id="" placeholder="Masukkan Judul Konten" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                                </div>
+
+                                <!-- SUBMIT -->
+                                <button type="submit" class=" text-xs w-full block transition-colors bg-main hover:bg-green-500  focus:bg-indigo-400 text-white rounded-lg
+                                        px-4 py-3 mt-3">Simpan
+                                </button>
+
+                            </form>
+
+                        </div>
+                    </div>
+
+                    </div>
+                </div>
+                </div>
+        </div>
+    </div>
+
+    <!-- MODAL SCRIPT-->
+    <script type="text/javascript">
+        function PopUp2(hideOrshow) {
+            if (hideOrshow == 'hide') document.getElementById('ac-wrapper-2').style.display = "none";
+            else document.getElementById('ac-wrapper-2').removeAttribute('style');
+        }
+
+    </script>
 </div>
 
 </body>

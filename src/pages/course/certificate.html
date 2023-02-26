@@ -303,6 +303,72 @@
 
     </div>
 
+    <!-- MODAL -->
+    <div>
+        <!-- MODAL TAGS-->
+        <div id="ac-wrapper" style='display:none'>
+            <div id="popup">
+
+                <!-- MODAL CONTENT -->
+                <div class="z-50 sm:left-[30vw] sm:right-[30vw] sm:top-[14vh]  modal fade fixed left-[14vw] right-[14vw] top-[25vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+                    <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+                    <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-blue-900 bg-clip-padding rounded-2xl outline-none text-current">
+
+                        <!-- MODAL BODY -->
+                        <div class="modal-body relative p-4">
+
+                            <!-- HEADING -->
+                            <div class="sm:mt-[8vh] mt-[3vh]">
+                                <h1 class="text-white xl:leading-10 lg:text-3xl sm:text-2xl mt-1 text-lg font-bold text-center leading-6">
+                                    Keren Kaaaaaaakk! <br>
+                                    Kakak berhasil <br>
+                                    menyelesaikan kelas <img class=" xl:w-12 lg:w-10 md:w-8 sm:w-6 inline w-5" src="../../assets/emoji/congrats.png" alt=""> 
+                                </h1>
+                            </div>
+
+                            <!-- DESCRIPTION -->
+                            <p class="text-white xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-[11px] font-light text-center">
+                                Selamat kak!! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/love.png" alt="">  
+                                Perjalanan kakak tinggal dikit lagi! <br class="hidden lg:block">
+                                Jangan lupa jaga kesehatan & Berdoa yang kenceng kak! <br class="hidden lg:block">
+                                Bismillah, aku yakin kakak bisa lolos dengan skor tinggi! <br class="hidden lg:block">
+                                semangat buat tesnya besok! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/congrats.png" alt="">
+                            </p>
+
+                            <!-- BUTTONS -->
+                            <section class="mt-2 mb-5">
+                                <Button onclick="PopUp('hide');" class=" sm:text-base mt-2 mx-auto  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-10 py-[11px] rounded-full flex flex-auto justify-center" href="">
+                                    Siap Lolos dengan skor tinggi!
+                                </Button>
+                            </section>
+
+                            <div class=" lg:block w-full h-6 hidden">
+
+                            </div>
+                        </div>
+
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MODAL SCRIPT -->
+        <script type="text/javascript">
+            function PopUp(hideOrshow) {
+                if (hideOrshow == 'hide') document.getElementById('ac-wrapper').style.display = "none";
+                else document.getElementById('ac-wrapper').removeAttribute('style');
+            }
+            
+            window.onload = function () {
+                setTimeout(function () {
+                    PopUp('show');
+                }, 1000);
+            }
+
+        </script>
+    </div>
+
     <!-- MOBILE MENU SCRIPT -->
     <script>
         function showDropdownOptions() {
@@ -310,68 +376,7 @@
         }
     </script>
 
-    <!-- MODAL TAGS-->
-    <div id="ac-wrapper" style='display:none'>
-        <div id="popup">
 
-            <!-- MODAL CONTENT -->
-            <div class="z-50 sm:left-[30vw] sm:right-[30vw] sm:top-[14vh]  modal fade fixed left-[14vw] right-[14vw] top-[25vh] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
-                <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
-                  <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-blue-900 bg-clip-padding rounded-2xl outline-none text-current">
-
-                    <!-- MODAL BODY -->
-                    <div class="modal-body relative p-4">
-
-                        <!-- HEADING -->
-                        <div class="sm:mt-[8vh] mt-[3vh]">
-                            <h1 class="text-white xl:leading-10 lg:text-3xl sm:text-2xl mt-1 text-lg font-bold text-center leading-6">
-                                Keren Kaaaaaaakk! <br>
-                                Kakak berhasil <br>
-                                menyelesaikan kelas <img class=" xl:w-12 lg:w-10 md:w-8 sm:w-6 inline w-5" src="../../assets/emoji/congrats.png" alt=""> 
-                            </h1>
-                        </div>
-
-                        <!-- DESCRIPTION -->
-                        <p class="text-white xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-[11px] font-light text-center">
-                            Selamat kak!! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/love.png" alt="">  
-                            Perjalanan kakak tinggal dikit lagi! <br class="hidden lg:block">
-                            Jangan lupa jaga kesehatan & Berdoa yang kenceng kak! <br class="hidden lg:block">
-                            Bismillah, aku yakin kakak bisa lolos dengan skor tinggi! <br class="hidden lg:block">
-                            semangat buat tesnya besok! <img class=" sm:w-6  inline w-5" src="../../assets/emoji/congrats.png" alt="">
-                        </p>
-
-                        <!-- BUTTONS -->
-                        <section class="mt-2 mb-5">
-                            <Button onclick="PopUp('hide');" class=" sm:text-base mt-2 mx-auto  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-10 py-[11px] rounded-full flex flex-auto justify-center" href="">
-                                Siap Lolos dengan skor tinggi!
-                            </Button>
-                        </section>
-
-                        <div class=" lg:block w-full h-6 hidden">
-
-                        </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-        </div>
-    </div>
-    
-    <!-- MODAL SCRIPT -->
-    <script type="text/javascript">
-        function PopUp(hideOrshow) {
-            if (hideOrshow == 'hide') document.getElementById('ac-wrapper').style.display = "none";
-            else document.getElementById('ac-wrapper').removeAttribute('style');
-        }
-        
-        window.onload = function () {
-            setTimeout(function () {
-                PopUp('show');
-            }, 1000);
-        }
-
-    </script>
 
 </body>
 </html>

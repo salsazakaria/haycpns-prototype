@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../../css/output.css" >
-
+    <link rel="icon" type="image/x-icon" href="assets/favico.ico">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +26,7 @@
             <div>
 
                 <!-- VIDEO -->
-                <div class=" aspect-w-16 aspect-h-9">
+                <div class="hidden aspect-w-16 aspect-h-9">
                     <iframe 
                         src="https://www.youtube.com/embed/15pLwUggfcg" 
                         frameborder="0" 
@@ -34,9 +34,9 @@
                         allowfullscreen>
                     </iframe>
                 </div>
-
+                
                 <!-- LINK -->
-                <div class=" hidden bg-main aspect-w-16 aspect-h-9 rounded-3xl ">
+                <div class=" bg-main aspect-w-16 aspect-h-9 rounded-3xl ">
                     
                     <!-- BG -->
                     <div class="rounded-3xl">
@@ -44,38 +44,40 @@
                     </div>
 
                     <!-- LOGO -->
-                    <div class="lg:mx-14 mx-10">
-                        <img class=" lg:bottom-10 lg:w-32 absolute bottom-6 w-20" src="../../assets/logos/logo.png" alt="">
+                    <div class="lg:mx-14 sm:mx-8 mx-5">
+                        <img class=" lg:bottom-10 lg:w-32 sm:bottom-5 sm:w-14 absolute bottom-3 w-12" src="../../assets/logos/logo.png" alt="">
                     </div>
 
                     <!-- LINK -->
-                    <div class="flex items-center justify-center">
-                        <a class=" lg:text-base md:text-[14px] transition-colors bg-orange-500 hover:bg-orange-600 px-7 py-[16px] rounded-full text-xs font-medium text-white" href="" target="_blank">Buka Konten</a>
+                    <div class="flex flex-col items-center justify-center">
+                        
+                        <a href="" target="_blank" class="lg:text-base md:text-[14px] transition-colors flex items-center bg-hijau hover:bg-green-400 px-4 py-3 rounded-full text-xs font-medium text-white" >
+                            Buka Konten
+                        </a>
+
                     </div>
 
                 </div>
+
             </div>
-            
+
             <!-- TITLE & NEXT BUTTON -->
             <div class="sm:mt-3 sm:flex sm:justify-between sm:items-center">
                 <div class=" text-white my-2">
                     <p class=" lg:mb-1 lg:text-2xl md:text-lg text-base">Dasar Nasionalisme</p>
                     <p class=" lg:text-sm text-xs text-slate-700">Materi bagian dari Nasionalisme</p>
                 </div>
-
+                
                 <div class="">
                     <a class="lg:text-base md:text-[14px] transition-colors bg-mainalt hover:bg-main text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center" href=""> Next Lessons</a>
                 </div>
-
-                <div class="hidden">
-                    <a class=" lg:text-base md:text-[14px] transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center" href=""> Download Certificate</a>
-                </div>
-            </div>
+                
+            </div>      
 
         </div>
 
         <!-- SIDEBAR MENU -->
-        <div class=" overflow-x-hidden overflow-y-auto lg:w-[370px] md:w-[390px] sm:w-[390px] sm:overflow-auto  sm:pr-6 sm:mx-4 sm:my-4 sm:px-4 sm:py-5 bg-dashside rounded-3xl relative mx-6 my-4 scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px] ">
+        <div class="overflow-x-hidden overflow-y-auto lg:w-[370px] md:w-[390px] sm:w-[390px] sm:overflow-auto sm:pr-6 sm:mx-4 sm:my-4 sm:px-4 sm:py-5 bg-dashside rounded-3xl relative mx-6 my-4 scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px] ">
 
             <!-- HEADER -->
             <div class=" ">
@@ -127,7 +129,7 @@
                     </button>
 
                     <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
-                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Podcast</a>
+                        <a href="../course/splash/access_denied.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Podcast</a>
                         <a href="../course/leaderboard.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Leaderboard</a>
                         <a href="../course/profile.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Settings</a>
                         <a href="../authentication/signin.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Logout</a>
@@ -155,7 +157,7 @@
                     </a>
 
                     <!-- PODCAST -->
-                    <a href="">
+                    <a href="../course/splash/access_denied.html">
                         <div class="flex justify-center items-center bg-blue-600 hover:bg-blue-800 p-2 rounded-lg w-11 h-11">
                             <div class="flex justify-center w-5 h-5">
                                 <img class="object-cover" src="../../assets/icons/fi_mic.png" alt="">
@@ -212,6 +214,7 @@
 
             <!-- LIST VIDEO -->
             <div class=" lg:mt-7 sm:h-[60vh] sm:pr-2 pl-0 mt-3 h-[42vh] flex flex-col overflow-auto scrollbar scrollbar-track-transparent scrollbar-thumb-slate-800 scrollbar-thumb-rounded-full scrollbar-corner-dashlight scrollbar-h-[4px] ">
+
 
                 <!-- LEVEL 1 -->
                 <div class="mb-6">
@@ -320,12 +323,28 @@
                 <!-- SIZEDBOX -->
                 <div class=" h-4"> </div>
 
+
             </div>
 
         </div>
 
     </div>
 
+    <!-- MENU : MOBILE ONLY -->
+    <div class="sm:hidden absolute top-0 right-0 z-[60] p-2 mt-3 mr-4 flex flex-col items-end">
+        <button onclick="showDropdownOptions()" class="flex flex-row justify-center w-10 px-2 py-2 text-gray-700 rounded-md shadow focus:outline-none focus:border-blue-600">
+            <img class="md:hidden w-5 h-5 object-cover" src="../../assets/icons/Menu-right.png" alt="">
+        </button>
+
+        <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
+            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Podcast</a>
+            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Leaderboard</a>
+            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Settings</a>
+            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Logout</a>
+        </div>
+    </div>
+
+    <!-- DROPDOWN SCRIPT -->
     <script>
         function showDropdownOptions() {
             document.getElementById("options").classList.toggle("hidden");

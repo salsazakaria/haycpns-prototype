@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/output.css" >
+    <link rel="icon" type="image/x-icon" href="../../../assets/favico.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Haycpns!</title>
+
+</head>
+
+<body class="scrollbar scrollbar-thumb-blue-50 scrollbar-track-white scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+    <!-- HERO -->
+    <section class="lg:pb-36 lg:rounded-b-[50px] pb-10 bg-main  w-full rounded-b-3xl">
+
+        <!-- BG -->
+        <div class="absolute right-0">
+            <img class="w-full h-80 sm:h-[400px] md:h-[480px] lg:h-[530px] object-cover" src="../../../assets/illustrations/BG.png" alt="" >
+        </div>
+
+        <!-- NAV MOBILE -->
+        <div class="md:hidden absolute z-50 top-0 right-0 p-2 mt-4 mr-4 flex flex-col items-end">
+          <button onclick="showDropdownOptions()" class="flex flex-row justify-center w-10 px-2 py-2 text-gray-700 rounded-md shadow focus:outline-none focus:border-blue-600">
+              <img class="md:hidden w-5 h-5 object-cover" src="../../../assets/icons/Menu-right.png" alt="">
+          </button>
+
+          <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
+            <a href="social.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Sosmed</a>
+            <a href="help.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Tanya Tanya</a>
+            <a href="../../course/classlocked.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Kelas</a>
+            <a href="../../authentication/signin.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Masuk</a>
+            <a href="../../authentication/signup.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Daftar</a>
+          </div>
+        </div>
+
+        <!-- NAV DESKTOP -->
+        <section class="nav xl:px-40 lg:px-36 px-8 pt-6 flex justify-between items-center">
+            <!-- LOGO -->
+            <a class="relative" href="index.html">
+              <img class="lg:w-20 w-16" src="../../../assets/logos/logo.png" alt="">
+            </a>
+            
+            <div class="hidden md:relative md:flex md:flex-row md:items-center gap-2 ">
+              <a class="mx-2 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="../../course/classlocked.html">Kelas</a>
+              <a class="mx-2 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="help.html">Tanya Tanya</a>
+              <a class="ml-2 mr-4 text-white hover:text-green-400 hover:font-semibold transition-all text-sm" href="social.html">Sosmed</a>
+
+              <a class="relative bg-mainlight hover:bg-green-400 transition-colors text-sm font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../../authentication/signin.html"> Masuk</a>
+              <a class="relative bg-white hover:bg-green-400 transition-colors text-sm font-medium text-blue-800 hover:text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../../authentication/signup.html"> Daftar</a>
+            </div>
+            
+        </section>
+
+        <!-- HERO -->
+        <div class="md:grid md:grid-cols-2 md:place-content-center lg:mt-6 ">
+
+          <!-- HERO IMG -->
+          <div class="hidden md:block relative">
+            <img class="xl:max-w-[520px] mx-auto max-w-[480px] mr-4 mt-8 mb-10" src="../../../assets/illustrations/hero_image.png" alt="">
+          </div>
+          
+          <!-- HERO MESSAGE-->
+          <div class="md:mt-14 px-8 pt-6 pb-10 text-white font-poppins ">
+
+            <!-- HERO TEXTS -->
+              <p class="xl:text-base lg:text-sm text-xs font-light">Halo Pejuang CPNS & Kedinasan!</p>
+              <h1 class="xl:text-[42px] xl:leading-10 mt-1 text-4xl font-bold ">
+                  Gabung <br class="sm:hidden"> 
+                  <span class="text-yellow-400"> Haycpns </span> <br>
+                  Mendadak <br class="sm:hidden">
+                  jago SKD!
+              </h1>
+              <p class="xl:mb-5 xl:text-base lg:text-sm mt-3 font-poppins text-xs font-light">Kami punya semua yang kamu butuhkan <br class="hidden lg:block">
+                  buat lolos tes SKD CPNS Maupun kedinasan!
+              </p>
+
+              <!-- BUTTON CTA MOBILE -->
+              <div class="mt-6 md:hidden">
+                  <a class="lg:text-base relative bg-white text-sm font-medium text-blue-800 px-8 py-[11px] rounded-full flex flex-auto justify-center" href="../../course/classlocked.html"> Masuk Kelas</a>
+              </div>
+              <!-- BUTTON CTA DESKTOP-->
+              <div class="hidden md:block mt-6">
+                <a class="lg:text-base relative bg-white hover:bg-green-500 transition-colors text-blue-800 hover:text-white px-7 py-[11px] rounded-full font-medium" href="../../course/classlocked.html"> Masuk Kelas</a>
+              </div>
+
+          </div>
+
+        </div>
+
+    </section>
+
+    <!-- 3 EASY STEPS -->
+    <div class="  xl:mx-36 lg:mx-24 lg:top-[-110px]  top-[-50px] relative h-[200px] mx-5 pl-5 pr-0 py-5 bg-white rounded-3xl">
+
+        <!-- TITLE -->
+        <div class="">
+            <a class=" xl:text-lg lg:text-base inline-block py-2 px-3 bg-main text-xs text-white font-poppins rounded-full" href="">3 Langkah Lolos Tes CPNS </a>
+        </div>
+
+        <!-- CARDLIST -->
+        <div class="lg:gap-6 flex overflow-auto gap-4 mt-5 scrollbar scrollbar-track-white scrollbar-thumb-snow scrollbar-thumb-rounded-full scrollbar-corner-snow scrollbar-h-[4px] ">
+
+            <!-- CARD : 1 -->
+            <div class="xl:w-[280px] xl:p-9  lg:w-[260px] lg:p-7 flex-none p-4 mb-6 w-[184px] bg-snow rounded-2xl">
+                <img class=" lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_steps1.png" alt="">
+                <p class="xl:text-lg lg:text-base mt-3  text-xs font-semibold text-bluedark">
+                    1. Pelajari Materi
+                </p>
+                <p class=" lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                    Pelajari semua materi secara
+                    runtut pada Superclass SKD
+                </p>
+            </div>
+
+            <!-- CARD : 2 -->
+            <div class="xl:w-[280px] xl:p-9  lg:w-[260px] lg:p-7 flex-none p-4 mb-6 w-[184px] bg-snow rounded-2xl">
+              <img class=" lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_steps2.png" alt="">
+              <p class="xl:text-lg lg:text-base mt-3  text-xs font-semibold text-bluedark">
+                2. Latihan & Tryout
+              </p>
+              <p class=" lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                Mulai biasakan diri dengan
+                Rutin mengerjakan Soal SKD
+              </p>
+          </div>
+
+            <!-- CARD : 3 -->
+            <div class="xl:w-[280px] xl:p-9  lg:w-[260px] lg:p-7 flex-none p-4 mb-6 w-[184px] bg-snow rounded-2xl">
+              <img class=" lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_steps3.png" alt="">
+              <p class="xl:text-lg lg:text-base mt-3  text-xs font-semibold text-bluedark">
+                3. Be a Winner
+              </p>
+              <p class=" lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                  Ikuti Tes CPNS & Taklukan
+                  Ujiannya secara anggun
+              </p>
+          </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="xl:h-[520px] xl:mx-36 lg:mx-24 lg:h-[500px] sm:h-[420px] h-[540px] mx-5 pl-5 pr-0 py-5 bg-white rounded-3xl">
+      
+      <!-- TITLE -->
+      <div class="">
+          <a class="xl:text-lg lg:text-base inline-block py-2 px-3 bg-main text-xs text-white font-poppins rounded-full" href="">Bimbel Online </a>
+      </div>
+
+      <!-- PRODUCT CARDS -->
+      <div class="lg:gap-6 flex overflow-auto gap-4 mt-5 scrollbar scrollbar-track-white scrollbar-thumb-snow scrollbar-thumb-rounded-full scrollbar-corner-snow scrollbar-h-[4px] ">
+            
+          <!-- CARD -->
+          <div class="lg:flex lg:bg-main lg:rounded-3xl">
+
+            <!-- BG -->
+            <div class="absolute right-0">
+              <img class="lg:h-96 w-full h-80 object-cover object-right-top" src="../../../assets/illustrations/BG.png" alt="" >
+            </div>
+
+            <!-- ILLUSTRATION (LG & XL ONLY) -->
+            <div class="hidden lg:block lg:flex-none lg:w-72 lg:ml-7 relative ">
+              <img class="lg:w-[500px] lg:h-[340px] h-10 w-10 object-cover" src="../../../assets/illustrations/ayogabung.png" alt="">
+            </div>
+
+            <!-- DETAIL PRODUCT-->
+            <div class="lg:pb-6 lg:pl-0 lg:p-12 flex flex-col py-7 px-7 mb-6 bg-main rounded-2xl text-white">
+    
+              <!-- TITLE -->
+              <p class=" lg:text-4xl mt-2 font-bold text-2xl">
+                CPNS Superclass
+              </p>
+              
+              <!-- DESCRIPTION -->
+              <p class="xl:text-base lg:text-sm lg:my-3 mt-2 font-normal text-[11px] leading-4">
+                Semua yang kamu butuhkan untuk lolos SKD CPNS ada di kelas ini!, <br class="hidden sm:block md:block"> Kuasai semua materi, raih nilai tinggi!
+              </p>
+    
+              <!-- FEATURE LIST -->
+              <div class="lg:grid xl:grid-cols-3 lg:grid-cols-2 lg:gap-4 sm:grid sm:grid-cols-3 text-white">
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold ">Video Super Lengkap  </p>
+                </div>
+    
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold">Latihan Soal CAT  </p>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold">Cara Cepat Haytricks!  </p>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold">Audio Haypodcast  </p>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold ">Grup Aktif Bahas Soal </p>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <img class="h-6 w-6" src="../../../assets/icons/icon_checked.png" alt="">
+                  <p class="lg:text-base text-xs font-bold ">Grup Aktif Bahas Soal </p>
+                </div>
+              </div>
+    
+              <!-- ACTION -->
+              <div class="xl:mt-6 lg:mt-4 lg:grid lg:grid-cols-4">
+    
+                <div></div>
+                <div></div>
+                <!-- PRICE -->
+                <p class="xl:text-[26px]  mt-5 font-bold text-2xl">
+                    IDR 119.000
+                </p>
+    
+                <!-- BUTTON -->
+                <div class="relative mt-5 mb-3">
+                  <a class="xl:text-lg lg:text-base bg-white hover:bg-green-500 transition-colors hover:text-white py-[11px] px-8 text-sm font-medium text-blue-800 rounded-full" href="pages/course/checkout.html">Gabung Kelas</a>
+                </div>
+              </div>
+    
+            </div>
+
+          </div>
+
+      </div>
+
+    </div>
+
+    <!-- SERVICES -->
+    <div class="xl:mx-36 lg:mx-24 lg:h-[350px] h-[280px] mx-5 pl-5 pr-0 py-5 bg-white rounded-3xl">
+
+        <!-- TITLE -->
+        <div class="">
+            <a class="xl:text-lg lg:text-base inline-block py-2 px-3 bg-main text-xs text-white font-poppins rounded-full" href="">Kemudahan </a>
+        </div>
+
+        <!-- CARDLIST -->
+        <div class="lg:gap-6 flex overflow-auto gap-4 mt-5 scrollbar scrollbar-track-white scrollbar-thumb-snow scrollbar-thumb-rounded-full scrollbar-corner-snow scrollbar-h-[4px]">
+
+            <!-- CARD : 1 -->
+            <div class="xl:py-10 xl:pl-9 xl:pr-6 xl:w-[278px] lg:py-8 lg:pl-8 lg:pr-4 lg:w-[180px] flex-none py-4 pl-4 pr-2 mb-6 w-[134px] bg-snow rounded-2xl">
+                <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_features1.png" alt="">
+                <p class="xl:text-lg lg:text-base mt-3 text-xs font-semibold text-bluedark">
+                  100% Online
+                </p>
+                <p class="lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                  Semua konten kursus dapat diakses secara online
+                </p>
+            </div>
+
+            <!-- CARD : 2 -->
+            <div class="xl:py-10 xl:pl-9 xl:pr-6 xl:w-[278px] lg:py-8 lg:pl-8 lg:pr-4 lg:w-[180px] flex-none py-4 pl-4 pr-2 mb-6 w-[134px] bg-snow rounded-2xl">
+              <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_features2.png" alt="">
+              <p class="xl:text-lg lg:text-base mt-3 text-xs font-semibold text-bluedark">
+                Akses 1 Tahun
+              </p>
+              <p class="lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                dapatkan akses kelas selama satu tahun penuh
+              </p>
+          </div>
+
+            <!-- CARD : 3 -->
+            <div class="xl:py-10 xl:pl-9 xl:pr-6 xl:w-[278px] lg:py-8 lg:pl-8 lg:pr-4 lg:w-[180px] flex-none py-4 pl-4 pr-2 mb-6 w-[134px] bg-snow rounded-2xl">
+              <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_features3.png" alt="">
+              <p class="xl:text-lg lg:text-base mt-3 text-xs font-semibold text-bluedark">
+                Fleksibel
+              </p>
+              <p class="lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                Jadwal belajar flexibel, kapan pun dimanapun
+              </p>
+          </div>
+
+            <!-- CARD : 4 -->
+            <div class="xl:py-10 xl:pl-9 xl:pr-6 xl:w-[278px] lg:py-8 lg:pl-8 lg:pr-4 lg:w-[180px] flex-none py-4 pl-4 pr-2 mb-6 w-[134px] bg-snow rounded-2xl">
+              <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/illustrations/img_features4.png" alt="">
+              <p class="xl:text-lg lg:text-base mt-3 text-xs font-semibold text-bluedark">
+                Sertifikat
+              </p>
+              <p class="lg:text-sm mt-1 font-normal text-bluedark text-[11px] leading-4">
+                Selesaikan  kursus & dapatkan sertifikat kelulusan
+              </p>
+          </div>
+
+        </div>
+
+    </div>
+
+    <!-- REVIEWS -->
+    <div id="reviews" class="xl:h-[360px] xl:mx-36 lg:mx-24 lg:h-[330px] h-[280px] mx-5 pl-5 pr-0 py-5 bg-white rounded-3xl">
+
+      <!-- TITLE -->
+      <div class="">
+          <a class="xl:text-lg lg:text-base inline-block py-2 px-3 bg-main text-xs text-white font-poppins rounded-full" href="">Reviews </a>
+      </div>
+
+      <!-- CARDLIST -->
+      <div class="lg:gap-7 flex overflow-auto gap-4 mt-5 scrollbar scrollbar-track-white scrollbar-thumb-snow scrollbar-thumb-rounded-full scrollbar-corner-snow scrollbar-h-[4px]">
+
+          <!-- CARD : 1 -->
+          <div class="xl:py-10 xl:pl-9 xl:pr-7 xl:w-[320px] lg:py-7 lg:pl-7 lg:pr-6 lg:w-[250px] flex-none py-4 pl-4 pr-4 mb-6 w-[184px] bg-snow rounded-2xl">
+              <img class="xl:h-[34px] xl:w-[160px] lg:h-[28px] lg:w-[140px] h-[22px] w-[120px]" src="../../../assets/illustrations/rating5.png" alt="">
+              <p class="xl:text-base lg:text-sm lg:py-2 mt-2 font-normal text-bluedark text-[11px] leading-4">
+                Aku mau ngucapin makasih buat kakak, Alhamdulillah SKD STIS lolos dan dapat skor tinggi, Makasih banyakkk!!! :)
+              </p>
+              <div class="xl:gap-4 mt-3 flex items-center gap-2">
+                <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/avatars/avatar-1.png" alt="">
+                <div class="">
+                  <p class="xl:text-lg lg:text-sm text-xs font-semibold text-bluedark">Ana Setiana</p>
+                  <p class="xl:text-base lg:text-sm text-xs  text-bluedark">Polstat STIS</p>
+                </div>
+              </div>
+          </div>
+
+          <!-- CARD : 2 -->
+          <div class="xl:py-10 xl:pl-9 xl:pr-7 xl:w-[320px] lg:py-7 lg:pl-7 lg:pr-6 lg:w-[250px] flex-none py-4 pl-4 pr-4 mb-6 w-[184px] bg-snow rounded-2xl">
+            <img class="xl:h-[34px] xl:w-[160px] lg:h-[28px] lg:w-[140px] h-[22px] w-[120px]" src="../../../assets/illustrations/rating5.png" alt="">
+            <p class="xl:text-base lg:text-sm lg:py-2 mt-2 font-normal text-bluedark text-[11px] leading-4">
+              Setelah perjuangan panjang akhirnya jadi anak imigrasi, kaget & enggak nyangka, terimakasih banyak kak!!!
+            </p>
+            <div class="xl:gap-4 mt-3 flex items-center gap-2">
+              <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/avatars/avatar-2.png" alt="">
+              <div class="">
+                <p class="xl:text-lg lg:text-sm text-xs font-semibold text-bluedark">Aliza Ananda</p>
+                <p class="xl:text-base lg:text-sm text-xs  text-bluedark">Poltekim</p>
+              </div>
+            </div>
+        </div>
+
+          <!-- CARD : 3 -->
+          <div class="xl:py-10 xl:pl-9 xl:pr-7 xl:w-[320px] lg:py-7 lg:pl-7 lg:pr-6 lg:w-[250px] flex-none py-4 pl-4 pr-4 mb-6 w-[184px] bg-snow rounded-2xl">
+            <img class="xl:h-[34px] xl:w-[160px] lg:h-[28px] lg:w-[140px] h-[22px] w-[120px]" src="../../../assets/illustrations/rating5.png" alt="">
+            <p class="xl:text-base lg:text-sm lg:py-2 mt-2 font-normal text-bluedark text-[11px] leading-4">
+              Rangkumannya bagus banget, gak monoton, materinya ringkas jelas, grupnya asik & aktif, worth it deh pokonya!!!
+            </p>
+            <div class="xl:gap-4 mt-3 flex items-center gap-2">
+              <img class="lg:h-14 lg:w-14 h-10 w-10" src="../../../assets/avatars/avatar-3.png" alt="">
+              <div class="">
+                <p class="xl:text-lg lg:text-sm text-xs font-semibold text-bluedark">Siti Solikha</p>
+                <p class="xl:text-base lg:text-sm text-xs  text-bluedark">PNS Kemenkeu</p>
+              </div>
+            </div>
+        </div>
+
+
+      </div>
+
+    </div>
+
+    <!-- CALL TO ACTION -->
+    <section class="xl:my-62 lg:my-52 relative top-[-50px] my-[150px] px-8 pt-6 pb-10 text-bluedark font-poppins ">
+
+      <h1 class="xl:text-5xl lg:text-4xl mt-1 text-center text-2xl font-bold ">Investasi Untuk 
+        Masa Depan
+      </h1>
+
+      <p class="xl:text-base lg:text-sm mt-3 text-center font-poppins text-xs font-normal">
+        Wujudkan mimpimu sekarang juga!  Tunggu apalagi? <br> Mulai pelajari & lolos SKD dengan skor tinggi! 
+      </p>
+
+      <div class=" mt-6 text-center">
+          <a class="xl:text-lg lg:text-base bg-main hover:bg-green-500 transition-colors hover:text-white py-[11px] px-8 text-sm font-medium text-white rounded-full" href="pages/course/classlocked.html">Gabung Kelas</a>
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <section class="">
+
+        <div class=" lg:container lg:mx-auto border-gray-200 border-t border-b mx-8 ">
+
+          <!-- LOGO -->
+          <img class="xl:mt-12 w-[90px] mt-8 m-auto " src="../../../assets/logos/logo_alt.png" alt="">
+
+          <!-- FOOTER MENU -->
+          <div class="xl:mb-12 accordion mt-6 mb-3 flex flex-col">
+            <div class="lg:mx-36 lg:grid lg:grid-cols-4 place-content-center">
+
+              <!-- OVERVIEW -->
+              <div class="mb-4 contentBx relative">
+                <div class="flex justify-between items-center label cursor-pointer">
+                  <div class="lg:text-lg relative text-sm font-poppins font-semibold">
+                    Overview
+                  </div>
+                  <img class="lg:hidden h-[7px] w-[17px] " src="../../../assets/icons/icon_arrow_down.png" alt="">
+                </div>
+  
+                <div class=" contentLx relative my-2">
+                  <ul class="lg:text-base text-sm ">
+                    <li> <a href="../../course/classlocked.html">Kelas</a> </li>
+                    <li>Blog</li>
+                    <li><a href="#reviews"></a> Testimoni</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- COMPANY -->
+              <div class="mb-4 contentBx relative">
+                <div class="flex justify-between items-center label cursor-pointer">
+                  <div class="lg:text-lg relative text-sm font-poppins font-semibold">
+                    Company
+                  </div>
+                  <img class="lg:hidden h-[7px] w-[17px] " src="assets/icons/icon_arrow_down.png" alt="">
+                </div>
+  
+                <div class="contentLx relative my-2">
+                  <ul class="lg:text-base text-sm ">
+                    <li> <a href="social.html">About</a> </li>
+                    <li> Career</li>
+                    <li> <a href="social.html">Contact Us</a> </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- EXPLORE -->
+              <div class="mb-4 ">
+                <div class="flex justify-between items-center label cursor-pointer">
+                  <div class="lg:text-lg relative text-sm font-poppins font-semibold">
+                    Explore
+                  </div>
+                  <img class="lg:hidden h-[7px] w-[17px] " src="assets/icons/icon_arrow_down.png" alt="">
+                </div>
+  
+                <div class="contentLx relative my-2">
+                  <ul class="lg:text-base text-sm ">
+                    <li> <a href="help.html">Help Center</a> </li>
+                    <li>Terms & Condition</li>
+                    <li>Privacy Policy</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- EMAIL -->
+              <div class="lg:mb-0 lg:mt-0 mb-4 mt-6">
+                <h5 class="lg:text-lg mb-4 text-sm font-semibold relative">
+                  Special Letter
+                </h5>
+                <form action="#">
+                  <label class="relative w-full">
+                    <input type="text" 
+                          class=" text-sm bg-gray-100 rounded-xl py-3 px-5 w-full focus:outline-none" 
+                          placeholder="Your email adress" />
+
+                    <button class="lg:top-[-12px] bg-main absolute rounded-xl right-0 p-3 text-white">
+                      <svg width="20" height="20" viewBox="0 0 24 24" class="fill-current" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M23.6177 0.411971C23.6163 0.410624 23.6152 0.409187 23.6138 0.407839C23.6124 0.406492 23.6109 0.405414 23.6095 0.404157C23.236 0.049307 22.7002 -0.0573008 22.2098 0.126411L0.833871 8.13353C0.268743 8.34518 -0.0623361 8.87521 0.0098048 9.4523C0.0821332 10.0294 0.53462 10.4694 1.13589 10.547L11.5833 11.8968C11.6028 11.8994 11.6185 11.9143 11.6212 11.9332L13.0301 21.9417C13.1112 22.5177 13.5704 22.9512 14.1729 23.0204C14.2279 23.0268 14.2824 23.0298 14.3364 23.0298C14.8735 23.0298 15.3486 22.7229 15.5495 22.231L23.9077 1.75274C24.0994 1.28302 23.9882 0.76983 23.6177 0.411971ZM1.30534 9.34475C1.2819 9.34169 1.27136 9.34039 1.26728 9.30788C1.26325 9.27537 1.27319 9.27159 1.29508 9.26347L21.2946 1.77187L11.9404 10.7333C11.8794 10.7163 1.30534 9.34475 1.30534 9.34475ZM14.37 21.7892C14.3614 21.8102 14.358 21.8198 14.3236 21.8158C14.2897 21.8119 14.2883 21.8017 14.2852 21.7794C14.2852 21.7794 12.8535 11.6495 12.8358 11.5911L22.19 2.62972L14.37 21.7892Z" /></svg>
+                    </button>
+                  </label>
+                </form>
+
+            
+              </div>
+              
+          </div>
+        </div>
+
+    </section>
+
+    <footer class="xl:py-16 lg:py-14 flex text-center px-4 py-8 justify-center">
+      <p class="lg:text-base text-xs">
+        Copyright 2023
+        <br>
+        All Rights Reserved by Haycpns
+      </p>
+    </footer>
+
+
+    <script>
+      function showDropdownOptions() {
+          document.getElementById("options").classList.toggle("hidden");
+      }
+    </script>
+
+</body>
+</html>

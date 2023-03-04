@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/output.css" >
+    <link rel="icon" type="image/x-icon" href="../../assets/favico.ico">
+
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Manage Pricing - Haycpns!</title>
+    
+</head>
+<body class="bg-dashbgdark scrollbar sm:scrollbar-track-dashside sm:scrollbar-thumb-dashlight sm:scrollbar-corner-dashside scrollbar-thumb-transparent scrollbar-track-transparent scrollbar-rounded-full scrollbar-thumb-rounded-full " >
+
+<!-- DASHBOARD -->
+<div class="flex flex-none">
+
+    <!-- DOCK -->
+    <div class=" xl:w-[23vw] lg:w-[25vw] sm:px-7 sm:my-auto sm:relative sm:-bottom-2 sm:mt-7 sm:flex-col sm:w-[30vw] sm:h-[90vh] sm:justify-start sm:items-start sm:rounded-3xl sm:mx-5 fixed bottom-5 flex flex-row justify-between items-center w-[90vw] mx-[5vw] px-5 py-5 bg-dashside rounded-2xl">
+
+        <!-- PROFILE -->
+        <div class="sm:mt-10 sm:mb-8 sm:flex sm:flex-col sm:justify-center sm:mx-auto sm:items-center hidden">
+            <!-- AVATAR -->
+            <img class=" xl:w-[70px] lg:w-16 w-14 object-cover" src="../../assets/avatars/avatar-1.png" alt="">
+
+            <!-- NAME -->
+            <P class="xl:text-base text-sm text-white mt-2">Salsa Zakaria</P>
+
+            <!-- EMAIL -->
+            <P class="text-xs mb-1 text-slate-400">Salsa@haycpns.com</P>
+
+            <!-- EDIT PROFILE -->
+            <a class=" text-[10px] font-semibold mt-1 px-2 py-1 transition-colors bg-main hover:bg-violet-600 text-white rounded-lg" href="../admin/profile.html">Edit Profile</a>
+
+        </div>
+
+        <!-- HOME : MANAGE MEMBERS -->
+        <a class=" sm:my-2 flex flex-row" href="members.html">
+            <svg class=" md:w-6 w-5  " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 14.5H14V21.5H21V14.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 14.5H3V21.5H10V14.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 3.5H14V10.5H21V3.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 3.5H3V10.5H10V3.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-3 transition-colors hover:text-cyan-300">Members</p>
+        </a>
+
+        <!-- MANAGE CONTENTS -->
+        <a class=" sm:my-2 flex flex-row" href="contents.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 4.5H3C1.89543 4.5 1 5.39543 1 6.5V18.5C1 19.6046 1.89543 20.5 3 20.5H21C22.1046 20.5 23 19.6046 23 18.5V6.5C23 5.39543 22.1046 4.5 21 4.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M1 10.5H23" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>  
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-3 transition-colors hover:text-green-400">Contents</p>
+        </a>
+
+        <!-- MANAGE PRICING -->
+        <a class=" sm:my-2 flex flex-row" href="pricing.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="stroke-cyan-500"  d="M6 2.5L3 6.5V20.5C3 21.0304 3.21071 21.5391 3.58579 21.9142C3.96086 22.2893 4.46957 22.5 5 22.5H19C19.5304 22.5 20.0391 22.2893 20.4142 21.9142C20.7893 21.5391 21 21.0304 21 20.5V6.5L18 2.5H6Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="stroke-cyan-500" d="M16 10.5C16 11.5609 15.5786 12.5783 14.8284 13.3284C14.0783 14.0786 13.0609 14.5 12 14.5C10.9391 14.5 9.92172 14.0786 9.17157 13.3284C8.42143 12.5783 8 11.5609 8 10.5" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="stroke-cyan-500" d="M3 6.5H21" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg> 
+            <p class="xl:text-[15px] sm:block hidden text-sm text-white my-auto ml-3 transition-colors hover:text-violet-400">Pricing</p>
+        </a>
+
+        <!-- LEADERBOARD -->
+        <a class=" sm:my-2 flex flex-row" href="leaderboard.html">
+            <svg class="md:w-6 w-5 " width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_529_4069)">
+                <path class="" d="M12 15.5C15.866 15.5 19 12.366 19 8.5C19 4.63401 15.866 1.5 12 1.5C8.13401 1.5 5 4.63401 5 8.5C5 12.366 8.13401 15.5 12 15.5Z" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="" d="M8.21 14.39L7 23.5L12 20.5L17 23.5L15.79 14.38" stroke="#7E8CAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_529_4069">
+                <rect width="24" height="24" fill="white" transform="translate(0 0.5)"/>
+                </clipPath>
+                </defs>
+            </svg>     
+            <p class=" xl:text-[15px] sm:block hidden text-sm text-slate-400  my-auto ml-3 transition-colors hover:text-blue-400">Leaderboard</p>
+        </a>
+
+        <!-- BACK -->
+        <a class=" sm:my-2 flex flex-row" href="../admin/course.html">
+            <svg width="21" height="21" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.48778 4.26421C7.05035 3.4712 7.96234 3 8.93462 3H21C22.6569 3 24 4.34315 24 6V18C24 19.6569 22.6569 21 21 21H8.93462C7.96234 21 7.05035 20.5288 6.48778 19.7358L1.41046 12.5786C1.16461 12.232 1.16461 11.768 1.41046 11.4214L6.48778 4.26421Z" stroke="#7E8CAC" stroke-width="2"/>
+            </svg>
+                
+            <p class="xl:text-[15px] sm:block hidden text-sm text-slate-400 my-auto ml-4 transition-colors hover:text-pink-400">Back</p>
+        </a>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class=" sm:h-[94vh] w-full mx-6 sm:mt-9 sm:w-full sm:mr-5 sm:ml-0 sm:rounded-2xl overflow-auto">
+
+        <!-- HEADER -->
+        <div class=" sm:pt-6 pt-3 pb-4 flex mt-1 ">
+            <!-- TITLE -->
+            <div class=" lg ml-1 flex flex-col ">
+                <p class=" lg:text-2xl sm:text-xl text-white">Manage Storefront</p>
+                <p class=" lg:mt-1 text-xs text-slate-400">Atur Metode Pembayaran & Toko</p>
+            </div>
+        </div>
+
+        <!-- EDIT CHECKOUT STRUCT -->
+        <div class="lg:w-[50vw] sm:w-[60vw] sm:h-[74vh] flex flex-col lg:flex-row justify-start w-full bg-dashside py-1 rounded-2xl">
+
+            <!-- CHECKOUT PREVIEW -->
+            <section class=" sm:pt-10 pt-6 px-8 bg-blue-900 rounded-2xl mt-6 mx-6 lg:mb-6">
+                <h1 class=" text-white sm:text-xl font-bold mb-3">Preview</h1>
+                <div class="sm:text-sm text-xs grid grid-cols-2 gap-2 place-content-between">
+                    <p class="text-white">Harga Kelas</p>
+                    <p class=" font-bold place-self-end text-violet-500">Rp. 179.000</p>
+    
+                    <p class="text-white">Diskon</p>
+                    <p class=" font-bold place-self-end text-pink-500"> - Rp. 50.000</p>
+        
+                    <p class="text-white">Kode Unik</p>
+                    <p class=" font-bold place-self-end text-hijau">+ Rp 876</p>
+        
+                    <p class="text-white">Total Transfer</p>
+                    <p class=" text-white font-bold place-self-end ">Rp. 119.876</p>
+                </div>
+
+                <a class="mt-8 sm:text-base transition-colors bg-mainlight hover:bg-green-500 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../course/splash/successfully_joined.html">Link Panduan</a>
+                <a class=" mb-8 sm:text-base mt-2  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="">Link Konfirmasi</a>
+            </section>
+
+            <!-- FORM -->
+            <div class=" sm:items-center flex flex-col mx-2 p-6 bg-dashside rounded-lg">
+                <!-- FIELDS -->
+                <form class="mb-3" action="#" method="POST">
+                    
+                    <!-- INFORMATION -->
+                    <div class="mb-3 ">
+                        <label class="block text-xs  text-gray-300">Edit Harga</label>
+                        <input type="number" name="" id="" placeholder="Masukkan Harga Kelas" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                    </div>
+
+                    <div class="mb-3 ">
+                        <label class="block text-xs  text-gray-300">Masukkan Diskon</label>
+                        <input type="number" name="" id="" placeholder="Masukkan Diskon" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                    </div>
+
+                    <div class="mb-3 ">
+                        <label class="block text-xs  text-gray-300">Masukkan Link Konfirmasi</label>
+                        <input type="text" name="" id="" placeholder="Masukkan Link Konfirmasi" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                    </div>
+
+                    <div class="mb-3 ">
+                        <label class="block text-xs  text-gray-300">Masukkan Link Panduan Pembayaran</label>
+                        <input type="text" name="" id="" placeholder="Masukkan Link Panduan Pembayaran" class=" text-xs text-gray-400 w-full px-4 py-3 rounded-lg bg-dashbg mt-2 border border-slate-700 focus:border-green-500 caret-green-400  focus:bg-dashbg care-gree focus:outline-none" autofocus autocomplete required>
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <button type="submit" class=" text-xs w-full block transition-colors bg-main hover:bg-green-500  focus:bg-indigo-400 text-white rounded-lg
+                            px-4 py-3 mt-6">Simpan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- SIZEDBOX -->
+        <div class=" sm:hidden w-full rounded-lg mb-24 bg-transparent">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</body>
+</html>

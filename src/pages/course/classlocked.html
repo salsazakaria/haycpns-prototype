@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../../css/output.css" >
-    <link rel="icon" type="image/x-icon" href="assets/favico.ico">
+    <link rel="icon" type="image/x-icon" href="../../assets/favico.ico">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,7 +62,7 @@
                 </div>
                 
                 <div class="">
-                    <a onclick="PopUp('show');" class="lg:text-base md:text-[14px] transition-colors bg-mainalt hover:bg-main text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center"> Lihat Benefit</a>
+                    <a onclick="PopUp('show');" class=" cursor-pointer lg:text-base md:text-[14px] transition-colors bg-mainalt hover:bg-main text-xs font-medium text-white px-7 py-[9px] rounded-full flex flex-auto justify-center"> Lihat Benefit</a>
                 </div>
                 
             </div>      
@@ -88,12 +88,17 @@
                         <!-- USER INFO -->
                         <div class="ml-2 flex flex-col">
                             <!-- NAME -->
-                            <p class="xl:text-base text-[12px] text-white mb-1">Wira Wahyudi</p>
+                            <p class="xl:text-sm text-[12px] text-white mb-1">Wira Wahyudi</p>
 
                             <!-- STATUS -->
                             <a class="xl:text-xs md:text-[10px] w-fit  bg-merahmuda text-white font-semibold text-[9px] py-[2px] px-2 rounded-md " href=""> Belum Siap </a>
                         </div>
+
                     </div>
+
+                    <a class="hidden sm:block" href="../authentication/signin.html">
+                        <img class="w-5" src="../../assets/icons/logout.png" alt="">
+                    </a>
 
                 </div>
 
@@ -122,20 +127,41 @@
                     </button>
 
                     <div id="options" class="hidden w-48 py-2 mt-2 bg-white rounded-lg shadow-xl">
+                        <a href="../course/checkout.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Invoice</a>
                         <a href="../course/splash/access_denied.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Podcast</a>
                         <a href="../course/leaderboard.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Leaderboard</a>
                         <a href="../course/profile.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Settings</a>
                         <a href="../authentication/signin.html" class="block px-4 py-2 text-gray-800 hover:bg-indigo-500 hover:text-white">Logout</a>
+                        
                     </div>
                 </div>
 
                 <!-- MENU : DESKTOP -->
                 <div class=" sm:flex sm:justify-evenly  hidden mt-3">
-                    <!-- LOGOUT -->
-                    <a href="../authentication/signin.html">
-                        <div class=" flex justify-center items-center bg-merahmuda hover:bg-pink-700 p-2 rounded-lg w-11 h-11">
+
+                    <!-- SETTINGS -->
+                    <a href="../course/profile.html">
+                        <div class="flex justify-center items-center bg-violet-600 hover:bg-violet-800 p-2 rounded-lg w-11 h-11">
                             <div class="flex justify-center w-5 h-5">
-                                <img class="object-cover" src="../../assets/icons/fi_power.png" alt="">
+                                <img class="object-cover" src="../../assets/icons/fi_settings.png" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- INVOICE -->
+                    <a href="../course/checkout.html">
+                        <div class=" flex justify-center items-center bg-blue-600 hover:bg-blue-700 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/Invoice.svg" alt="">
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- PODCAST -->
+                    <a href="../course/splash/access_denied.html">
+                        <div class="flex justify-center items-center bg-orange-500 hover:bg-orange-600 p-2 rounded-lg w-11 h-11">
+                            <div class="flex justify-center w-5 h-5">
+                                <img class="object-cover" src="../../assets/icons/fi_mic.png" alt="">
                             </div>
                         </div>
                     </a>
@@ -149,23 +175,7 @@
                         </div>
                     </a>
 
-                    <!-- PODCAST -->
-                    <a href="../course/splash/access_denied.html">
-                        <div class="flex justify-center items-center bg-blue-600 hover:bg-blue-800 p-2 rounded-lg w-11 h-11">
-                            <div class="flex justify-center w-5 h-5">
-                                <img class="object-cover" src="../../assets/icons/fi_mic.png" alt="">
-                            </div>
-                        </div>
-                    </a>
 
-                    <!-- SETTINGS -->
-                    <a href="../course/profile.html">
-                        <div class="flex justify-center items-center bg-violet-600 hover:bg-violet-800 p-2 rounded-lg w-11 h-11">
-                            <div class="flex justify-center w-5 h-5">
-                                <img class="object-cover" src="../../assets/icons/fi_settings.png" alt="">
-                            </div>
-                        </div>
-                    </a>
 
                 </div>
 
@@ -327,7 +337,7 @@
         <div id="popup">
 
             <!-- MODAL CONTENT -->
-            <div class="z-50 lg:left-[10vw] lg:rigt-[10vw] sm:left-[10vw] sm:right-[10vw] sm:top-[14vh]  modal fade fixed left-[14vw] right-[14vw] top-[10vh] sm:w-[80vw] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
+            <div class="z-50 lg:left-[10vw] lg:rigt-[10vw] sm:left-[10vw] sm:right-[10vw] sm:top-[14vh]  modal fade fixed left-[14vw] right-[14vw] top-[16vh] sm:w-[80vw] w-[60wv] h-full outline-none overflow-x-hidden overflow-y-auto" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-modal="true" role="dialog">
                 <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
                   <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-main bg-clip-padding rounded-2xl outline-none text-current">
 

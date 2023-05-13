@@ -781,8 +781,8 @@ body {
   bottom: 0.75rem;
 }
 
-.top-\[10vh\] {
-  top: 10vh;
+.top-\[16vh\] {
+  top: 16vh;
 }
 
 .-top-2 {
@@ -793,16 +793,12 @@ body {
   top: 20vh;
 }
 
-.top-\[14vh\] {
-  top: 14vh;
+.left-0 {
+  left: 0px;
 }
 
-.top-\[18vh\] {
-  top: 18vh;
-}
-
-.top-\[16vh\] {
-  top: 16vh;
+.-top-10 {
+  top: -2.5rem;
 }
 
 .isolate {
@@ -819,6 +815,18 @@ body {
 
 .z-\[60\] {
   z-index: 60;
+}
+
+.z-40 {
+  z-index: 40;
+}
+
+.z-30 {
+  z-index: 30;
+}
+
+.z-20 {
+  z-index: 20;
 }
 
 .float-right {
@@ -851,6 +859,10 @@ body {
 
 .m-auto {
   margin: auto;
+}
+
+.m-5 {
+  margin: 1.25rem;
 }
 
 .mx-2 {
@@ -926,6 +938,11 @@ body {
 .mx-0 {
   margin-left: 0px;
   margin-right: 0px;
+}
+
+.mx-52 {
+  margin-left: 13rem;
+  margin-right: 13rem;
 }
 
 .mx-7 {
@@ -1059,6 +1076,22 @@ body {
 
 .mt-\[22vh\] {
   margin-top: 22vh;
+}
+
+.mt-\[3\%\] {
+  margin-top: 3%;
+}
+
+.mt-\[1\%\] {
+  margin-top: 1%;
+}
+
+.mt-\[13\%\] {
+  margin-top: 13%;
+}
+
+.mt-\[0\.1\%\] {
+  margin-top: 0.1%;
 }
 
 .box-border {
@@ -1253,6 +1286,11 @@ body {
   height: 58vh;
 }
 
+.max-h-fit {
+  max-height: -moz-fit-content;
+  max-height: fit-content;
+}
+
 .w-full {
   width: 100%;
 }
@@ -1344,6 +1382,10 @@ body {
 
 .w-20 {
   width: 5rem;
+}
+
+.w-44 {
+  width: 11rem;
 }
 
 .max-w-\[480px\] {
@@ -2472,6 +2514,20 @@ body {
   background-color: rgb(8 145 178 / var(--tw-bg-opacity));
 }
 
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.from-blue-600 {
+  --tw-gradient-from: #2563eb;
+  --tw-gradient-to: rgb(37 99 235 / 0);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.to-violet-600 {
+  --tw-gradient-to: #7c3aed;
+}
+
 .decoration-slice {
   -webkit-box-decoration-break: slice;
           box-decoration-break: slice;
@@ -2623,6 +2679,10 @@ body {
   padding: 0px;
 }
 
+.p-10 {
+  padding: 2.5rem;
+}
+
 .p-5 {
   padding: 1.25rem;
 }
@@ -2715,6 +2775,11 @@ body {
 .px-10 {
   padding-left: 2.5rem;
   padding-right: 2.5rem;
+}
+
+.py-\[12px\] {
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 .pb-10 {
@@ -2890,6 +2955,15 @@ body {
 .text-base {
   font-size: 1rem;
   line-height: 1.5rem;
+}
+
+.text-\[76px\] {
+  font-size: 76px;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
 }
 
 .font-medium {
@@ -3789,6 +3863,11 @@ body {
 .hover\:bg-violet-500:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(139 92 246 / var(--tw-bg-opacity));
+}
+
+.hover\:bg-blue-600:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity));
 }
 
 .hover\:bg-pink-500:hover {

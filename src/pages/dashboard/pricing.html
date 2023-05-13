@@ -14,6 +14,47 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <title>Manage Pricing - Haycpns!</title>
+
+    <!-- STYLE -->
+    <style>
+        .tooltip {
+          position: relative;
+          display: inline-block;
+        }
+        
+        .tooltip .tooltiptext {
+          visibility: hidden;
+          width: 140px;
+          background-color: #555;
+          color: #fff;
+          text-align: center;
+          border-radius: 6px;
+          padding: 5px;
+          position: absolute;
+          z-index: 1;
+          bottom: 150%;
+          left: 50%;
+          margin-left: -75px;
+          opacity: 0;
+          transition: opacity 0.3s;
+        }
+        
+        .tooltip .tooltiptext::after {
+          content: "";
+          position: absolute;
+          top: 100%;
+          left: 50%;
+          margin-left: -5px;
+          border-width: 5px;
+          border-style: solid;
+          border-color: #555 transparent transparent transparent;
+        }
+        
+        .tooltip:hover .tooltiptext {
+          visibility: visible;
+          opacity: 1;
+        }
+        </style>
     
 </head>
 <body class="bg-dashbgdark scrollbar sm:scrollbar-track-dashside sm:scrollbar-thumb-dashlight sm:scrollbar-corner-dashside scrollbar-thumb-transparent scrollbar-track-transparent scrollbar-rounded-full scrollbar-thumb-rounded-full " >
@@ -130,7 +171,15 @@
                 </div>
 
                 <a class="mt-8 sm:text-base transition-colors bg-mainlight hover:bg-green-500 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="../course/splash/successfully_joined.html">Link Panduan</a>
-                <a class=" mb-8 sm:text-base mt-2  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="">Link Konfirmasi</a>
+                <a class=" mb-2 sm:text-base mt-2  transition-colors bg-hijau hover:bg-green-400 text-xs font-medium text-white px-7 py-[11px] rounded-full flex flex-auto justify-center" href="">Link Konfirmasi</a>
+
+                <!-- COPY LINK CHECKOUT -->
+                <div class="tooltip w-full mx-0">
+                    <!-- INPUT LINK CHECKOUT HERE -->
+                    <input class="hidden" type="text" value="017701003246535" id="myInput">
+                    <a onclick="myFunction()" onmouseout="outFunc()" class=" sm:text-base mb-8 transition-colors text-blue-800 bg-white hover:bg-blue-600 hover:text-white text-xs font-medium  px-7 py-[11px] rounded-full flex flex-auto justify-center" >  <span class="tooltiptext" id="myTooltip">Copy to clipboard</span> Copy Link Checkout</a>
+                </div>
+
             </section>
 
             <!-- FORM -->
@@ -165,6 +214,8 @@
                             px-4 py-3 mt-6">Simpan
                     </button>
 
+
+
                 </form>
 
             </div>
@@ -180,7 +231,22 @@
 
 </div>
 
-
+<script>
+    function myFunction() {
+      var copyText = document.getElementById("myInput");
+      copyText.select();
+      copyText.setSelectionRange(0, 99999);
+      navigator.clipboard.writeText(copyText.value);
+      
+      var tooltip = document.getElementById("myTooltip");
+      tooltip.innerHTML = "Copied: " + copyText.value;
+    }
+    
+    function outFunc() {
+      var tooltip = document.getElementById("myTooltip");
+      tooltip.innerHTML = "Copy to clipboard";
+    }
+  </script>
 
 </body>
 </html>
